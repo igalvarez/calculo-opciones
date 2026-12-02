@@ -1,26 +1,45 @@
-1. ANCHO% (los tres gráficos)
-IIF(BBTOP(2,20,0)-BBBOT(2,20,0)>BBTOP(2,20,1)-BBBOT(2,20,1) AND C<O,-1,1)*(100*((BBTOP(2,20,0)-BBBOT(2,20,0))/(BBTOP(2,20,1)-BBBOT(2,20,1))-1)+35-ABS(100*((BBTOP(2,20,0)-BBBOT(2,20,0))/(BBTOP(2,20,1)-BBBOT(2,20,1))-1)-35))/2
+FORMULAS TC2000 VIGENTES (estado a 30/11/2026)
 
-2. DISPARO en 5m y en 10m (la misma fórmula)
+Qué fórmula va en cada gráfico:
+  5m : 1, 2, 4, 9
+  10m: 1, 2, 5, 8
+  15m: 1, 3, 6, 7
+  1H : 1, 2, 5, 8
+
+Notas:
+- Ancho% (1): solo dibuja cuando la banda de Bollinger se abre. Con vela alcista la barra va hacia arriba, con vela bajista hacia abajo, y cuando la banda se cierra vale 0 (sin barra). Los valores de apertura son los mismos que con la fórmula anterior. Pendiente de comprobar en TC2000: GOOGL 15m el 18/11 a las 14:00 debe quedar sin barra, y el 30/11 a las 11:00 debe seguir en +13,70.
+- Escalera 15m (6): la condición de no salto usa O1 y O2 (apertura de 1 y 2 velas atrás). Pendiente de confirmar que TC2000 acepta esa sintaxis; en INTC el 30/11 a las 10:00 debe dar 0.
+- Disparo 15m (3) y Disparo grande 15m (7) son las versiones originales (referencia simple de 8 velas).
+- Disparo grande es el Disparo cuando su valor llega al umbral (15m 2,2; 10m y 1H 3,0; 5m 3,5).
+
+1. ANCHO% (los tres gráficos y 1H; solo dibuja cuando la banda se abre: positivo con vela alcista, negativo con vela bajista, 0 cuando la banda se cierra)
+IIF(BBTOP(2,20,0)-BBBOT(2,20,0)>BBTOP(2,20,1)-BBBOT(2,20,1),IIF(C<O,-1,1)*(100*((BBTOP(2,20,0)-BBBOT(2,20,0))/(BBTOP(2,20,1)-BBBOT(2,20,1))-1)+35-ABS(100*((BBTOP(2,20,0)-BBBOT(2,20,0))/(BBTOP(2,20,1)-BBBOT(2,20,1))-1)-35))/2,0)
+
+2. DISPARO en 5m, 10m y 1H (la misma fórmula, umbral 2,5)
 IIF(ABS(C-O)*80>=IIF(((C1-C2)*(C-O)>0 AND ABS(C1-C2)*80>=25*(ABS(C2-C3)+ABS(C3-C4)+ABS(C4-C5)+ABS(C5-C6)+ABS(C6-C7)+ABS(C7-C8)+ABS(C8-C9)+ABS(C9-C10))) OR ((C2-C3)*(C-O)>0 AND ABS(C2-C3)*80>=25*(ABS(C3-C4)+ABS(C4-C5)+ABS(C5-C6)+ABS(C6-C7)+ABS(C7-C8)+ABS(C8-C9)+ABS(C9-C10)+ABS(C10-C11))) OR ((C3-C4)*(C-O)>0 AND ABS(C3-C4)*80>=25*(ABS(C4-C5)+ABS(C5-C6)+ABS(C6-C7)+ABS(C7-C8)+ABS(C8-C9)+ABS(C9-C10)+ABS(C10-C11)+ABS(C11-C12))),7,25)*(ABS(C1-C2)+ABS(C2-C3)+ABS(C3-C4)+ABS(C4-C5)+ABS(C5-C6)+ABS(C6-C7)+ABS(C7-C8)+ABS(C8-C9)),(C-O)*8/(ABS(C1-C2)+ABS(C2-C3)+ABS(C3-C4)+ABS(C4-C5)+ABS(C5-C6)+ABS(C6-C7)+ABS(C7-C8)+ABS(C8-C9)),0)
 
-3. DISPARO en 15m
+3. DISPARO en 15m (umbral 1,8, referencia de 8 velas)
 IIF(ABS(C-O)*80>=IIF(((C1-C2)*(C-O)>0 AND ABS(C1-C2)*80>=18*(ABS(C2-C3)+ABS(C3-C4)+ABS(C4-C5)+ABS(C5-C6)+ABS(C6-C7)+ABS(C7-C8)+ABS(C8-C9)+ABS(C9-C10))) OR ((C2-C3)*(C-O)>0 AND ABS(C2-C3)*80>=18*(ABS(C3-C4)+ABS(C4-C5)+ABS(C5-C6)+ABS(C6-C7)+ABS(C7-C8)+ABS(C8-C9)+ABS(C9-C10)+ABS(C10-C11))) OR ((C3-C4)*(C-O)>0 AND ABS(C3-C4)*80>=18*(ABS(C4-C5)+ABS(C5-C6)+ABS(C6-C7)+ABS(C7-C8)+ABS(C8-C9)+ABS(C9-C10)+ABS(C10-C11)+ABS(C11-C12))),7,18)*(ABS(C1-C2)+ABS(C2-C3)+ABS(C3-C4)+ABS(C4-C5)+ABS(C5-C6)+ABS(C6-C7)+ABS(C7-C8)+ABS(C8-C9)),(C-O)*8/(ABS(C1-C2)+ABS(C2-C3)+ABS(C3-C4)+ABS(C4-C5)+ABS(C5-C6)+ABS(C6-C7)+ABS(C7-C8)+ABS(C8-C9)),0)
 
-4. ESCALERA en 5m
+4. ESCALERA en 5m (2 velas, umbral 1,0, peso 70%)
 IIF((C-C1)*(C1-C2)>0 AND (C-O)*(C-C2)>0 AND ABS(C-C2)*80>=10*(ABS(C1-C2)+ABS(C2-C3)+ABS(C3-C4)+ABS(C4-C5)+ABS(C5-C6)+ABS(C6-C7)+ABS(C7-C8)+ABS(C8-C9)) AND ABS(C-C1)*100<=70*ABS(C-C2) AND ABS(C1-C2)*100<=70*ABS(C-C2),(C-C2)*8/(ABS(C1-C2)+ABS(C2-C3)+ABS(C3-C4)+ABS(C4-C5)+ABS(C5-C6)+ABS(C6-C7)+ABS(C7-C8)+ABS(C8-C9)),0)
 
-5. ESCALERA en 10m
+5. ESCALERA en 10m y 1H (2 velas, umbral 2,0, peso 70%)
 IIF((C-C1)*(C1-C2)>0 AND (C-O)*(C-C2)>0 AND ABS(C-C2)*80>=20*(ABS(C1-C2)+ABS(C2-C3)+ABS(C3-C4)+ABS(C4-C5)+ABS(C5-C6)+ABS(C6-C7)+ABS(C7-C8)+ABS(C8-C9)) AND ABS(C-C1)*100<=70*ABS(C-C2) AND ABS(C1-C2)*100<=70*ABS(C-C2),(C-C2)*8/(ABS(C1-C2)+ABS(C2-C3)+ABS(C3-C4)+ABS(C4-C5)+ABS(C5-C6)+ABS(C6-C7)+ABS(C7-C8)+ABS(C8-C9)),0)
 
-6. ESCALERA en 15m
-IIF((C-C1)*(C1-C2)>0 AND (C1-C2)*(C2-C3)>0 AND (C-O)*(C-C3)>0 AND ABS(C-C3)*80>=20*(ABS(C1-C2)+ABS(C2-C3)+ABS(C3-C4)+ABS(C4-C5)+ABS(C5-C6)+ABS(C6-C7)+ABS(C7-C8)+ABS(C8-C9)),(C-C3)*8/(ABS(C1-C2)+ABS(C2-C3)+ABS(C3-C4)+ABS(C4-C5)+ABS(C5-C6)+ABS(C6-C7)+ABS(C7-C8)+ABS(C8-C9)),0)
+6. ESCALERA en 15m (3 velas, umbral 2,0, con condición de no salto entre velas; usa O, O1 y O2)
+IIF((C-C1)*(C1-C2)>0 AND (C1-C2)*(C2-C3)>0 AND (C-O)*(C-C3)>0 AND ABS(C-C3)*80>=20*(ABS(C1-C2)+ABS(C2-C3)+ABS(C3-C4)+ABS(C4-C5)+ABS(C5-C6)+ABS(C6-C7)+ABS(C7-C8)+ABS(C8-C9)) AND ABS(O-C1)*10<=ABS(C-C3) AND ABS(O1-C2)*10<=ABS(C-C3) AND ABS(O2-C3)*10<=ABS(C-C3),(C-C3)*8/(ABS(C1-C2)+ABS(C2-C3)+ABS(C3-C4)+ABS(C4-C5)+ABS(C5-C6)+ABS(C6-C7)+ABS(C7-C8)+ABS(C8-C9)),0)
 
-7. DISPAROGRANDE en 15m
+7. DISPAROGRANDE en 15m (umbral 2,2)
 IIF(ABS(C-O)*80>=22*(ABS(C1-C2)+ABS(C2-C3)+ABS(C3-C4)+ABS(C4-C5)+ABS(C5-C6)+ABS(C6-C7)+ABS(C7-C8)+ABS(C8-C9)),(C-O)*8/(ABS(C1-C2)+ABS(C2-C3)+ABS(C3-C4)+ABS(C4-C5)+ABS(C5-C6)+ABS(C6-C7)+ABS(C7-C8)+ABS(C8-C9)),0)
 
-8. DISPAROGRANDE en 10m
+8. DISPAROGRANDE en 10m y 1H (umbral 3,0)
 IIF(ABS(C-O)*80>=30*(ABS(C1-C2)+ABS(C2-C3)+ABS(C3-C4)+ABS(C4-C5)+ABS(C5-C6)+ABS(C6-C7)+ABS(C7-C8)+ABS(C8-C9)),(C-O)*8/(ABS(C1-C2)+ABS(C2-C3)+ABS(C3-C4)+ABS(C4-C5)+ABS(C5-C6)+ABS(C6-C7)+ABS(C7-C8)+ABS(C8-C9)),0)
 
-9. DISPAROGRANDE en 5m
+9. DISPAROGRANDE en 5m (umbral 3,5)
 IIF(ABS(C-O)*80>=35*(ABS(C1-C2)+ABS(C2-C3)+ABS(C3-C4)+ABS(C4-C5)+ABS(C5-C6)+ABS(C6-C7)+ABS(C7-C8)+ABS(C8-C9)),(C-O)*8/(ABS(C1-C2)+ABS(C2-C3)+ABS(C3-C4)+ABS(C4-C5)+ABS(C5-C6)+ABS(C6-C7)+ABS(C7-C8)+ABS(C8-C9)),0)
+
+HISTORIAL DE CAMBIOS
+- 30/11/2026: Ancho% (1) solo dibuja la apertura de banda; antes dibujaba también el cierre como barra negativa.
+- 30/11/2026: Escalera 15m (6) con condición de no salto entre velas (evita contar el gap de la noche como escalera).
+- 30/11/2026: Disparo 15m (3) y Disparo grande 15m (7) vuelven a las versiones originales (se probó una referencia ajustada y se revirtió).

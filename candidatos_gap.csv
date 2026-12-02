@@ -1,0 +1,10 @@
+Ticker;Gap manana;Mov. inicial %;Recuperado %;Por completar %;Cruzo cierre ant.
+META;PUT;1,73;128,9;0,0;Si
+PLTR;PUT;0,46;489,9;0,0;Si
+NFLX;CALL;0,97;173,5;4,2;No
+NVDA;CALL;0,31;667,4;15,0;No
+IBM;CALL;0,59;142,8;18,2;No
+DASH;CALL;1,67;104,9;28,6;No
+TSLA;PUT;0,43;574,0;40,2;No
+AMZN;PUT;0,83;100,9;54,3;No
+AMD;PUT;0,61;202,9;57,6;No

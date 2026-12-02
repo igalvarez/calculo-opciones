@@ -32,3 +32,6 @@ NOW
 IBM
 COIN
 BABA
+# Anadidos desde el WatchList de TC2000 (imagen)
+INTC
+QCOM
