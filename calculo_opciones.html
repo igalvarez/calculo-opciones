@@ -160,7 +160,7 @@
 
       <div class="field">
         <label class="big-label" for="ask">ASK (prima)</label>
-        <input type="number" id="ask" placeholder="1.24" step="0.01" inputmode="decimal">
+        <input type="text" id="ask" placeholder="124 → 1.24" inputmode="numeric" autocomplete="off">
         <div class="ask-hint" id="ask-hint"></div>
       </div>
 
@@ -205,7 +205,7 @@
     <div class="acciones-row">
       <div class="field">
         <label class="big-label" for="sp-price">Precio de compra ($)</label>
-        <input type="number" id="sp-price" placeholder="300.00" step="0.01" inputmode="decimal" oninput="calcStock()">
+        <input type="text" id="sp-price" placeholder="30000 → 300.00" inputmode="numeric" autocomplete="off">
         <div class="warn-txt" id="sp-price-warn">⚠️ Supera el 50% del monto disponible</div>
       </div>
       <div class="field">
@@ -525,6 +525,27 @@ function calcular() {
     detail.textContent = 'Necesitas ' + fmt(coste + comTotal) + ' (prima + comis.) pero tienes ' + fmt(saldo);
   }
 }
+
+/* ASK y PRECIO DE COMPRA: se escriben solo dígitos y el campo pone el punto decimal
+   (133 → 1.33, 50 → 0.50). Solo formatea el texto del campo; los cálculos siguen
+   leyendo .value igual que antes. */
+function autoDecimal(el, despues) {
+  function formatear() {
+    const dig = el.value.replace(/\D/g, '').replace(/^0+(?=\d)/g, '');
+    el.value = dig === '' ? '' : (parseInt(dig, 10) / 100).toFixed(2);
+  }
+  el.addEventListener('input', function () { formatear(); if (despues) despues(); });  // formatea primero, calcula después
+  el.addEventListener('paste', function (e) {          // si pegas "1.33" o "1,33" lo respeta tal cual
+    const txt = (e.clipboardData || window.clipboardData).getData('text').trim().replace(',', '.');
+    if (/^\d*\.\d+$/.test(txt)) {
+      e.preventDefault();
+      el.value = parseFloat(txt).toFixed(2);
+      el.dispatchEvent(new Event('input', { bubbles: true }));
+    }
+  });
+}
+autoDecimal(document.getElementById('ask'));                    // calcular() se engancha después, en la línea siguiente
+autoDecimal(document.getElementById('sp-price'), function () { calcStock(); });
 
 document.querySelectorAll('input').forEach(el => { el.addEventListener('input', calcular); el.addEventListener('change', calcular); });
 document.getElementById('monto').addEventListener('input', calcularMaxContratos);
