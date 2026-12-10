@@ -267,17 +267,17 @@ def h_agenda(D):
 
 def h_proximos(D):
     P = D["proximos"]
-    t = "Earnings · próximos 7 días · las grandes + top 10"
+    t = "Earnings · próximos 7 días · tus tickers de rp.xls"
     if not P["ok"]:
         return sec(t, vacio("Calendario del Nasdaq no disponible ahora mismo.", "n"))
     if not P["filas"]:
-        return sec(t, vacio("Ninguna de las grandes reporta en los próximos 7 días."))
+        return sec(t, vacio(f'Ninguno de tus {P.get("total", "")} tickers de rp.xls reporta en los próximos 7 días.'))
 
     def fila(x):
         top = " " + chip("★") if x["extra"] else ""
         return (f'<div class="pe"><span class="hr">{esc(x["hora"])}</span><b>{esc(x["sym"])}</b>'
                 f'<span class="nm">{esc(x["nombre"])}{top}</span><span class="cp">{cap_txt(x["cap"])}</span></div>')
-    nota = "BO: antes de abrir · AC: tras el cierre · n/d: hora no confirmada. ★ = entra por capitalización."
+    nota = "BO: antes de abrir · AC: tras el cierre · n/d: hora no confirmada."
     if P["falta"]:
         nota += " Sin earnings en la ventana: " + ", ".join(P["falta"]) + "."
     return sec(t, _por_dias(P["filas"], fila), nota)

@@ -2809,15 +2809,29 @@ def datos_agenda():
                           nivel="rojo" if color==Fore.RED else "amarillo" if color==Fore.YELLOW else ""))
     return dict(filas=filas,err=err,fuente=fuente)
 
+def _tickers_rp():
+    """Tickers de rp.xls (Excel de rangos de la academia, junto al script): los que opera o.py. Mismo criterio que o.py."""
+    import re,html
+    try:
+        text=open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"rp.xls"),encoding="utf-8",errors="replace").read()
+    except Exception: return []
+    res=[]
+    for row in re.findall(r"<tr>(.*?)</tr>",text,re.S|re.I):
+        cells=[html.unescape(re.sub(r"<[^>]+>","",c)).strip() for c in re.findall(r"<td[^>]*>(.*?)</td>",row,re.S|re.I)]
+        if len(cells)>=4 and re.fullmatch(r"[A-Z.]{1,6}",cells[0].upper()) and cells[0].upper() not in res: res.append(cells[0].upper())
+    return res
+
 def datos_earnings_proximos(cal,cal_ok,hoy):
-    if not cal_ok: return dict(ok=False,filas=[],falta=[])
-    rows=[r for d in [hoy+datetime.timedelta(days=i) for i in range(7)] for r in cal.get(d,[])]
+    """Earnings de los próximos 7 días SOLO de los tickers de rp.xls (los que opera o.py). GOOG y GOOGL cuentan como el mismo emisor."""
+    if not cal_ok: return dict(ok=False,filas=[],falta=[],total=0)
+    mios=set(_tickers_rp()); alias={"GOOG":"GOOGL","GOOGL":"GOOG"}
+    mios|={alias[t] for t in list(mios) if t in alias}
+    rows=[r for d in [hoy+datetime.timedelta(days=i) for i in range(7)] for r in cal.get(d,[]) if r["sym"] in mios]
     orden={"BO":0,"AC":1,"?":2}
-    sel=sorted(_seleccion_grandes(rows),key=lambda x:(x[0]["fecha"],orden[x[0]["hora"]],-x[0]["cap"]))
+    rows.sort(key=lambda r:(r["fecha"],orden[r["hora"]],-r["cap"]))
     filas=[dict(fecha=r["fecha"],hora={"BO":"BO","AC":"AC","?":"n/d"}[r["hora"]],sym=r["sym"],nombre=_nombre_corto(r),
-                cap=r["cap"],extra=extra) for r,extra in sel]
-    vistos={f["sym"] for f in filas}
-    return dict(ok=True,filas=filas,falta=[t for t in ["AAPL","MSFT","NVDA","AMZN","GOOGL","META","TSLA"] if t not in vistos])
+                cap=r["cap"],extra=False) for r in rows]
+    return dict(ok=True,filas=filas,falta=[],total=len(set(_tickers_rp())))
 
 SPLITS_CAP_MEGA=200e9        # capitalización mínima para ser "mega cap" (200.000 M$)
 
@@ -2914,11 +2928,11 @@ def print_pre_agenda(A):
     else: print(f"  {Fore.LIGHTBLACK_EX}Sin eventos USA de alto impacto (★★★) en los próximos 7 días.{Style.RESET_ALL}")
 
 def print_pre_earnings_proximos(P,hoy):
-    print(f"\n{Fore.CYAN}04{Style.RESET_ALL}  {Fore.YELLOW}{Style.BRIGHT}EARNINGS — PRÓXIMOS 7 DÍAS — LAS GRANDES + TOP 10 POR CAPITALIZACIÓN{Style.RESET_ALL}")
+    print(f"\n{Fore.CYAN}04{Style.RESET_ALL}  {Fore.YELLOW}{Style.BRIGHT}EARNINGS — PRÓXIMOS 7 DÍAS — TICKERS DE rp.xls{Style.RESET_ALL}")
     if not P["ok"]:
         print(f"  {Fore.RED}Calendario del Nasdaq no disponible ahora mismo.{Style.RESET_ALL}"); return
     if not P["filas"]:
-        print(f"  {Fore.LIGHTBLACK_EX}Ninguna de las grandes reporta en los próximos 7 días.{Style.RESET_ALL}"); return
+        print(f"  {Fore.LIGHTBLACK_EX}Ninguno de tus tickers de rp.xls reporta en los próximos 7 días.{Style.RESET_ALL}"); return
     print(f"  {Style.BRIGHT}{'FECHA':<11}{'HORA':<6}{'TICKER':<8}{'EMPRESA':<26}{'CAP.':>7}{Style.RESET_ALL}")
     print("  "+"-"*62)
     for f in P["filas"]:
