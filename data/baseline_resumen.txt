@@ -5,62 +5,62 @@ VALORES NORMALES (15 dias de datos)
   tipico = lo habitual (mediana) | max = tope de lo normal (el 90% de las veces esta por debajo)
 
 ticker   venc strikes normal (tipico / max) spread$ normal (tipico / max)  fotos
-   SPY   0DTE                         4 / 9                     1,0 / 1,0    277
-   QQQ   0DTE                        5 / 11                     1,0 / 1,0    277
-   IWM   0DTE                         0 / 2                     1,0 / 1,0    277
+   SPY   0DTE                         4 / 9                     1,0 / 1,0    295
+   QQQ   0DTE                        5 / 11                     1,0 / 1,0    295
+   IWM   0DTE                         0 / 2                     1,0 / 1,0    295
    DIA   0DTE                       0 / 0,9                   15,5 / 24,9     57
-   DIA 1-7DTE                         5 / 9                   37,0 / 62,0    220
+   DIA 1-7DTE                         5 / 9                   36,0 / 61,0    238
   SOXL   0DTE                         0 / 1                   10,0 / 19,4     42
-  SOXL 1-7DTE                         4 / 5                    4,0 / 13,0    136
+  SOXL 1-7DTE                         3 / 5                    4,0 / 13,0    154
   TSLA   0DTE                         0 / 1                     4,0 / 7,0    110
-  TSLA 1-7DTE                         4 / 5                     4,0 / 6,0     68
+  TSLA 1-7DTE                         3 / 5                     4,0 / 6,0     86
   AMZN   0DTE                         0 / 1                     4,0 / 7,0    110
-  AMZN 1-7DTE                         2 / 3                     4,0 / 8,0     68
+  AMZN 1-7DTE                         2 / 3                     5,0 / 8,0     86
   NVDA   0DTE                         1 / 3                     1,0 / 2,0    110
-  NVDA 1-7DTE                         5 / 7                     1,0 / 2,0     68
+  NVDA 1-7DTE                         4 / 6                     1,0 / 2,0     86
   AVGO   0DTE                         2 / 4                    6,0 / 10,0     89
-  AVGO 1-7DTE                       10 / 27                    6,0 / 16,0     89
+  AVGO 1-7DTE                        9 / 26                    5,0 / 15,0    107
     MU   0DTE                        4 / 10                    8,0 / 16,0    110
-    MU 1-7DTE                       20 / 25                    7,0 / 12,0     68
+    MU 1-7DTE                       19 / 25                    7,0 / 17,9     86
    AMD   0DTE                       2 / 4,2                   12,0 / 20,0    110
-   AMD 1-7DTE                     10 / 12,5                   15,0 / 26,0     68
+   AMD 1-7DTE                       10 / 12                   16,0 / 28,9     86
   MSFT   0DTE                         1 / 2                     5,0 / 8,1    110
-  MSFT 1-7DTE                         5 / 6                    8,0 / 13,0     68
+  MSFT 1-7DTE                         5 / 6                    8,0 / 12,0     86
   PLTR   0DTE                         0 / 0                   14,5 / 21,0     57
-  PLTR 1-7DTE                         1 / 3                    7,0 / 14,0    220
+  PLTR 1-7DTE                         1 / 3                    8,0 / 13,0    238
   ORCL   0DTE                         0 / 1                   10,0 / 27,4     57
-  ORCL 1-7DTE                       5 / 9,1                    8,0 / 14,0    220
+  ORCL 1-7DTE                         5 / 9                    8,0 / 14,0    238
   GOOG   0DTE                         0 / 1                    7,0 / 11,0     42
-  GOOG 1-7DTE                         4 / 6                   10,0 / 18,9    136
+  GOOG 1-7DTE                         4 / 6                   10,0 / 18,0    154
   META   0DTE                         3 / 5                    7,0 / 13,0    110
-  META 1-7DTE                        9 / 12                   10,0 / 21,6     68
+  META 1-7DTE                        9 / 12                    7,0 / 20,0     86
   NFLX   0DTE                         0 / 0                     3,5 / 5,1     57
-  NFLX 1-7DTE                         1 / 1                     3,0 / 5,0    220
+  NFLX 1-7DTE                         1 / 1                     3,0 / 5,0    238
   AAPL   0DTE                         0 / 1                     2,0 / 4,0    110
-  AAPL 1-7DTE                         2 / 3                     2,0 / 4,0     68
+  AAPL 1-7DTE                         2 / 3                     2,0 / 4,0     86
     GS 1-7DTE                       18 / 19                   60,0 / 85,0      6
    CAT 1-7DTE                     21,5 / 24                  94,5 / 108,0      6
    WMT   0DTE                         0 / 0                    7,0 / 15,4     57
-   WMT 1-7DTE                         1 / 2                    6,0 / 11,0    220
+   WMT 1-7DTE                         1 / 2                    6,0 / 11,0    238
    LOW   0DTE                         0 / 0                 200,0 / 270,5     57
-   LOW 1-7DTE                         1 / 2                  70,0 / 175,0    220
+   LOW 1-7DTE                         1 / 2                  70,0 / 175,0    238
     HD   0DTE                         0 / 0                  40,0 / 127,0     57
-    HD 1-7DTE                         2 / 3                   23,0 / 68,0    220
+    HD 1-7DTE                         2 / 3                   25,0 / 68,8    238
   UBER   0DTE                         0 / 0                    6,0 / 11,1     57
-  UBER 1-7DTE                         1 / 2                     4,0 / 9,0    220
+  UBER 1-7DTE                         1 / 2                     4,0 / 9,0    238
   LYFT   0DTE                         0 / 0                   30,0 / 69,8     57
-  LYFT 1-7DTE                         0 / 0                    9,0 / 20,0    220
+  LYFT 1-7DTE                         0 / 0                    9,0 / 20,0    238
   DASH   0DTE                         0 / 0                 152,0 / 217,0     57
-  DASH 1-7DTE                         1 / 3                  76,0 / 155,6    220
+  DASH 1-7DTE                         1 / 3                  71,0 / 152,0    238
    NOW   0DTE                       0 / 0,6                    7,0 / 11,0     42
-   NOW 1-7DTE                         3 / 6                   10,0 / 17,4    136
+   NOW 1-7DTE                         3 / 6                   10,0 / 17,0    154
    IBM   0DTE                         0 / 1                   52,0 / 94,6     42
-   IBM 1-7DTE                         3 / 5                   29,0 / 64,8    136
+   IBM 1-7DTE                         3 / 5                   30,0 / 63,0    154
   COIN   0DTE                       0 / 0,8                   11,0 / 22,6     42
-  COIN 1-7DTE                         5 / 8                   18,0 / 34,0    136
+  COIN 1-7DTE                         5 / 8                   18,0 / 33,3    154
   BABA   0DTE                         0 / 0                    8,5 / 15,9     42
-  BABA 1-7DTE                         2 / 4                    8,0 / 14,9    136
+  BABA 1-7DTE                         2 / 4                    7,0 / 14,0    154
   INTC   0DTE                         0 / 0                     3,0 / 5,0     42
-  INTC 1-7DTE                         3 / 5                     3,0 / 6,0    136
+  INTC 1-7DTE                         3 / 5                     3,0 / 6,0    154
   QCOM   0DTE                         0 / 1                   21,0 / 57,6     42
-  QCOM 1-7DTE                         3 / 6                   21,0 / 45,0    136
+  QCOM 1-7DTE                         3 / 6                   22,0 / 45,3    154
