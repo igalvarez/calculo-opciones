@@ -1,60 +1,61 @@
 
-VALORES NORMALES (25 dias de datos)
+VALORES NORMALES (26 dias de datos)
   strikes = cuantos contratos (strikes) hay desde el ATM hasta tu contrato. 1 = el contiguo al ATM
   spread$ = ancho bid-ask de ese contrato, en $ por contrato
   tipico = lo habitual (mediana) | max = tope de lo normal (el 90% de las veces esta por debajo)
 
 ticker   venc franja strikes normal (tipico / max) spread$ normal (tipico / max)  fotos
-   SPY   0DTE  09:30                        7 / 12                     1,0 / 1,0     24
-   SPY   0DTE  10:00                      6 / 10,9                     1,0 / 1,0     48
-   SPY   0DTE  10:30                         5 / 9                     1,0 / 1,0     47
-   SPY   0DTE  11:00                         4 / 8                     1,0 / 1,0     46
-   SPY   0DTE  11:30                     3,5 / 8,3                     1,0 / 1,0     48
-   SPY   0DTE  12:00                       3 / 7,5                     1,0 / 1,0     48
-   SPY   0DTE  12:30                       3 / 7,7                     1,0 / 1,0     49
-   SPY   0DTE  13:00                         3 / 7                     1,0 / 1,0     52
-   SPY   0DTE  13:30                         2 / 7                     1,0 / 1,0     47
+   SPY   0DTE  09:30                        7 / 12                     1,0 / 1,0     25
+   SPY   0DTE  10:00                      6 / 10,5                     1,0 / 1,0     50
+   SPY   0DTE  10:30                         5 / 9                     1,0 / 1,0     49
+   SPY   0DTE  11:00                         4 / 8                     1,0 / 1,0     47
+   SPY   0DTE  11:30                         4 / 8                     1,0 / 1,0     50
+   SPY   0DTE  12:00                       3 / 7,3                     1,0 / 1,0     49
+   SPY   0DTE  12:30                       3 / 7,5                     1,0 / 1,0     50
+   SPY   0DTE  13:00                       3 / 6,9                     1,0 / 1,0     54
+   SPY   0DTE  13:30                         2 / 7                     1,0 / 1,0     49
    SPY   0DTE  14:00                       2 / 6,7                     1,0 / 1,0     45
-   SPY   0DTE  14:30                         2 / 5                     1,0 / 1,0     47
-   SPY   0DTE  15:00                         1 / 1                     1,0 / 1,0      1
+   SPY   0DTE  14:30                         2 / 5                     1,0 / 1,0     49
+   SPY   0DTE  15:00                       1 / 1,8                     1,0 / 1,0      2
    SPY   0DTE  15:30                             -                             -      1
-   QQQ   0DTE  09:30                    9,5 / 15,3                     1,0 / 1,0     24
-   QQQ   0DTE  10:00                      7 / 12,6                     1,0 / 1,0     48
-   QQQ   0DTE  10:30                        6 / 11                     1,0 / 1,0     47
-   QQQ   0DTE  11:00                        5 / 10                     1,0 / 1,0     46
-   QQQ   0DTE  11:30                         4 / 9                     1,0 / 1,0     48
-   QQQ   0DTE  12:00                         4 / 8                     1,0 / 1,0     48
-   QQQ   0DTE  12:30                         4 / 8                     1,0 / 1,0     49
-   QQQ   0DTE  13:00                       3 / 6,7                     1,0 / 1,0     52
-   QQQ   0DTE  13:30                       3 / 7,9                     1,0 / 1,0     47
+   QQQ   0DTE  09:30                      9 / 15,1                     1,0 / 1,0     25
+   QQQ   0DTE  10:00                      7 / 12,2                     1,0 / 1,0     50
+   QQQ   0DTE  10:30                        6 / 11                     1,0 / 1,0     49
+   QQQ   0DTE  11:00                        5 / 10                     1,0 / 1,0     47
+   QQQ   0DTE  11:30                         4 / 9                     1,0 / 1,0     50
+   QQQ   0DTE  12:00                         4 / 8                     1,0 / 1,0     49
+   QQQ   0DTE  12:30                         4 / 8                     1,0 / 1,0     50
+   QQQ   0DTE  13:00                       3 / 6,3                     1,0 / 1,0     54
+   QQQ   0DTE  13:30                       3 / 7,6                     1,0 / 1,0     49
    QQQ   0DTE  14:00                       2 / 6,2                     1,0 / 1,0     45
-   QQQ   0DTE  14:30                         2 / 5                     1,0 / 1,0     47
-   QQQ   0DTE  15:00                         1 / 1                     1,0 / 1,0      1
+   QQQ   0DTE  14:30                         2 / 5                     1,0 / 1,0     49
+   QQQ   0DTE  15:00                         1 / 1                     1,0 / 1,0      2
    QQQ   0DTE  15:30                         0 / 0                     1,0 / 1,0      1
-   IWM   0DTE  09:30                         1 / 3                     1,0 / 1,6     24
-   IWM   0DTE  10:00                         1 / 2                     1,0 / 1,0     48
-   IWM   0DTE  10:30                         0 / 2                     1,0 / 1,0     47
-   IWM   0DTE  11:00                         0 / 1                     1,0 / 1,0     46
-   IWM   0DTE  11:30                         0 / 1                     1,0 / 1,0     48
-   IWM   0DTE  12:00                         0 / 1                     1,0 / 1,0     48
-   IWM   0DTE  12:30                         0 / 1                     1,0 / 2,0     49
-   IWM   0DTE  13:00                       0 / 1,5                     1,0 / 2,0     52
-   IWM   0DTE  13:30                         0 / 1                     1,0 / 1,6     47
+   IWM   0DTE  09:30                         1 / 3                     1,0 / 1,4     25
+   IWM   0DTE  10:00                         1 / 2                     1,0 / 1,0     50
+   IWM   0DTE  10:30                         0 / 2                     1,0 / 1,0     49
+   IWM   0DTE  11:00                         0 / 1                     1,0 / 1,0     47
+   IWM   0DTE  11:30                         0 / 1                     1,0 / 1,0     50
+   IWM   0DTE  12:00                         0 / 1                     1,0 / 1,0     49
+   IWM   0DTE  12:30                         0 / 1                     1,0 / 2,0     50
+   IWM   0DTE  13:00                       0 / 1,5                     1,0 / 2,0     54
+   IWM   0DTE  13:30                         0 / 1                     1,0 / 2,0     49
    IWM   0DTE  14:00                       0 / 0,6                     1,0 / 2,0     45
-   IWM   0DTE  14:30                         0 / 0                     1,0 / 2,0     47
-   IWM   0DTE  15:00                             -                             -      1
+   IWM   0DTE  14:30                         0 / 0                     1,0 / 2,0     49
+   IWM   0DTE  15:00                         0 / 0                     2,0 / 2,0      2
    IWM   0DTE  15:30                         0 / 0                     2,0 / 2,0      1
-   DIA   0DTE  09:30                       0 / 1,8                   16,0 / 25,4      5
-   DIA   0DTE  10:00                       0 / 0,7                   17,0 / 25,0     10
-   DIA   0DTE  10:30                       0 / 1,1                   15,0 / 24,5      9
-   DIA   0DTE  11:00                         0 / 0                   15,0 / 19,0     10
-   DIA   0DTE  11:30                         0 / 0                   17,0 / 22,6     10
-   DIA   0DTE  12:00                         0 / 0                   13,0 / 19,0     10
-   DIA   0DTE  12:30                         0 / 0                   17,0 / 27,2     10
-   DIA   0DTE  13:00                         0 / 0                   20,0 / 27,6     11
-   DIA   0DTE  13:30                         0 / 0                   12,0 / 12,0      6
+   DIA   0DTE  09:30                       0 / 1,4                   16,0 / 24,2      6
+   DIA   0DTE  10:00                       0 / 0,5                   17,0 / 25,0     12
+   DIA   0DTE  10:30                         0 / 1                   15,0 / 24,0     11
+   DIA   0DTE  11:00                         0 / 0                   14,5 / 18,7     11
+   DIA   0DTE  11:30                         0 / 0                   17,0 / 20,2     12
+   DIA   0DTE  12:00                         0 / 0                   12,5 / 18,0     11
+   DIA   0DTE  12:30                         0 / 0                   17,0 / 26,0     11
+   DIA   0DTE  13:00                         0 / 0                   17,5 / 26,5     13
+   DIA   0DTE  13:30                         0 / 0                   12,5 / 12,9      8
    DIA   0DTE  14:00                             -                             -      6
-   DIA   0DTE  14:30                             -                             -      6
+   DIA   0DTE  14:30                             -                             -      8
+   DIA   0DTE  15:00                             -                             -      1
    DIA 1-7DTE  09:30                     3,5 / 8,3                   48,0 / 76,8     19
    DIA 1-7DTE  10:00                       3 / 8,9                   34,5 / 55,8     38
    DIA 1-7DTE  10:30                         3 / 8                   33,0 / 61,0     38
@@ -68,17 +69,18 @@ ticker   venc franja strikes normal (tipico / max) spread$ normal (tipico / max)
    DIA 1-7DTE  14:30                         3 / 7                   31,0 / 53,0     41
    DIA 1-7DTE  15:00                         0 / 0                   43,0 / 55,0      1
    DIA 1-7DTE  15:30                         0 / 0                   15,0 / 16,6      1
-  SOXL   0DTE  09:30                       0,5 / 1                     7,0 / 9,1      4
-  SOXL   0DTE  10:00                         0 / 2                    4,0 / 14,0      8
-  SOXL   0DTE  10:30                         0 / 1                    5,5 / 13,5      7
-  SOXL   0DTE  11:00                       0 / 0,4                    3,0 / 14,2      8
-  SOXL   0DTE  11:30                         0 / 0                    8,5 / 19,4      8
-  SOXL   0DTE  12:00                         0 / 0                    7,0 / 12,1      8
-  SOXL   0DTE  12:30                         0 / 0                    7,0 / 16,6      8
-  SOXL   0DTE  13:00                         0 / 0                     4,5 / 8,5      9
-  SOXL   0DTE  13:30                         0 / 0                   28,0 / 28,0      6
+  SOXL   0DTE  09:30                         0 / 1                     7,0 / 8,8      5
+  SOXL   0DTE  10:00                       0 / 1,8                    4,0 / 13,4     10
+  SOXL   0DTE  10:30                       0 / 5,9                    2,5 / 12,5      9
+  SOXL   0DTE  11:00                       0 / 0,4                    3,0 / 14,2      9
+  SOXL   0DTE  11:30                         0 / 0                    6,0 / 18,2     10
+  SOXL   0DTE  12:00                         0 / 0                    7,0 / 12,1      9
+  SOXL   0DTE  12:30                         0 / 0                    7,0 / 16,6      9
+  SOXL   0DTE  13:00                         0 / 0                     4,5 / 8,5     11
+  SOXL   0DTE  13:30                         0 / 0                   28,0 / 28,0      8
   SOXL   0DTE  14:00                       58 / 58                 204,0 / 204,0      6
-  SOXL   0DTE  14:30                             -                             -      6
+  SOXL   0DTE  14:30                             -                             -      8
+  SOXL   0DTE  15:00                             -                             -      1
   SOXL 1-7DTE  09:30                         2 / 5                    7,0 / 14,2     15
   SOXL 1-7DTE  10:00                         2 / 5                    4,0 / 11,2     30
   SOXL 1-7DTE  10:30                         2 / 5                    4,0 / 13,0     31
@@ -92,18 +94,18 @@ ticker   venc franja strikes normal (tipico / max) spread$ normal (tipico / max)
   SOXL 1-7DTE  14:30                         2 / 4                    6,0 / 11,0     33
   SOXL 1-7DTE  15:00                         0 / 0                     2,0 / 2,0      1
   SOXL 1-7DTE  15:30                         0 / 0                    8,5 / 10,5      1
-  TSLA   0DTE  09:30                       2 / 4,2                    6,0 / 13,2     12
-  TSLA   0DTE  10:00                         1 / 2                     3,0 / 7,6     24
-  TSLA   0DTE  10:30                       1 / 1,1                     4,0 / 6,0     23
-  TSLA   0DTE  11:00                         0 / 1                     3,0 / 6,0     24
-  TSLA   0DTE  11:30                         0 / 1                     3,0 / 7,0     24
-  TSLA   0DTE  12:00                         0 / 1                     3,0 / 5,0     24
-  TSLA   0DTE  12:30                         0 / 1                     3,0 / 7,2     24
-  TSLA   0DTE  13:00                       0 / 0,3                     4,0 / 6,0     25
-  TSLA   0DTE  13:30                         0 / 1                     4,0 / 7,0     24
+  TSLA   0DTE  09:30                         1 / 4                    6,0 / 12,0     13
+  TSLA   0DTE  10:00                         1 / 2                     3,0 / 7,2     26
+  TSLA   0DTE  10:30                         1 / 1                     3,5 / 6,0     25
+  TSLA   0DTE  11:00                         0 / 1                     3,0 / 5,8     25
+  TSLA   0DTE  11:30                         0 / 1                     3,0 / 7,0     26
+  TSLA   0DTE  12:00                         0 / 1                     3,0 / 5,0     25
+  TSLA   0DTE  12:30                         0 / 1                     3,0 / 7,1     25
+  TSLA   0DTE  13:00                         0 / 0                     4,0 / 6,0     27
+  TSLA   0DTE  13:30                         0 / 1                     4,0 / 6,8     26
   TSLA   0DTE  14:00                         0 / 0                     4,0 / 9,6     23
-  TSLA   0DTE  14:30                         0 / 0                     4,0 / 9,6     24
-  TSLA   0DTE  15:00                             -                             -      1
+  TSLA   0DTE  14:30                         0 / 0                     4,0 / 9,2     26
+  TSLA   0DTE  15:00                             -                             -      2
   TSLA 1-7DTE  09:30                         3 / 6                    7,5 / 12,7      7
   TSLA 1-7DTE  10:00                         4 / 5                     3,0 / 7,3     14
   TSLA 1-7DTE  10:30                         3 / 5                     3,5 / 5,0     15
@@ -116,18 +118,18 @@ ticker   venc franja strikes normal (tipico / max) spread$ normal (tipico / max)
   TSLA 1-7DTE  14:00                         2 / 4                     4,0 / 5,3     14
   TSLA 1-7DTE  14:30                         2 / 4                     3,0 / 4,1     15
   TSLA 1-7DTE  15:30                     0,5 / 0,9                     2,0 / 2,8      1
-  AMZN   0DTE  09:30                         1 / 1                    9,0 / 12,0     12
-  AMZN   0DTE  10:00                         0 / 1                     5,0 / 7,0     24
-  AMZN   0DTE  10:30                         0 / 1                     5,0 / 6,4     23
-  AMZN   0DTE  11:00                         0 / 1                     4,0 / 6,4     24
-  AMZN   0DTE  11:30                       0 / 0,8                     4,0 / 6,0     24
-  AMZN   0DTE  12:00                         0 / 1                     4,0 / 5,4     24
-  AMZN   0DTE  12:30                         0 / 1                     4,0 / 6,0     24
-  AMZN   0DTE  13:00                         0 / 0                     5,0 / 7,0     25
-  AMZN   0DTE  13:30                       0 / 0,3                     4,5 / 6,0     24
+  AMZN   0DTE  09:30                         1 / 1                    8,5 / 12,0     13
+  AMZN   0DTE  10:00                         0 / 1                     5,0 / 7,0     26
+  AMZN   0DTE  10:30                         0 / 1                     5,0 / 6,2     25
+  AMZN   0DTE  11:00                         0 / 1                     4,0 / 6,4     25
+  AMZN   0DTE  11:30                       0 / 0,8                     4,0 / 6,0     26
+  AMZN   0DTE  12:00                         0 / 1                     4,0 / 5,3     25
+  AMZN   0DTE  12:30                         0 / 1                     4,0 / 6,0     25
+  AMZN   0DTE  13:00                         0 / 0                     5,0 / 7,0     27
+  AMZN   0DTE  13:30                       0 / 0,3                     4,5 / 6,0     26
   AMZN   0DTE  14:00                         0 / 0                     4,5 / 9,5     23
-  AMZN   0DTE  14:30                         0 / 0                    5,0 / 10,4     24
-  AMZN   0DTE  15:00                         0 / 0                     8,0 / 8,0      1
+  AMZN   0DTE  14:30                         0 / 0                    5,0 / 10,0     26
+  AMZN   0DTE  15:00                         0 / 0                     8,0 / 8,0      2
   AMZN 1-7DTE  09:30                         2 / 4                    6,0 / 14,0      7
   AMZN 1-7DTE  10:00                         2 / 3                     5,0 / 9,0     14
   AMZN 1-7DTE  10:30                       2 / 2,5                     4,0 / 7,0     15
@@ -140,18 +142,18 @@ ticker   venc franja strikes normal (tipico / max) spread$ normal (tipico / max)
   AMZN 1-7DTE  14:00                         2 / 2                     3,0 / 6,6     14
   AMZN 1-7DTE  14:30                         2 / 2                     4,0 / 7,0     15
   AMZN 1-7DTE  15:30                     0,5 / 0,9                     3,0 / 3,8      1
-  NVDA   0DTE  09:30                       2 / 3,2                     2,0 / 3,0     12
-  NVDA   0DTE  10:00                         1 / 2                     1,0 / 2,0     24
-  NVDA   0DTE  10:30                         1 / 2                     1,0 / 2,0     23
-  NVDA   0DTE  11:00                         0 / 2                     1,0 / 2,0     24
-  NVDA   0DTE  11:30                         0 / 2                     1,0 / 2,0     24
-  NVDA   0DTE  12:00                         0 / 2                     1,5 / 2,0     24
-  NVDA   0DTE  12:30                         1 / 2                     1,0 / 2,0     24
-  NVDA   0DTE  13:00                         0 / 2                     1,0 / 2,0     25
-  NVDA   0DTE  13:30                         0 / 2                     1,0 / 2,0     24
+  NVDA   0DTE  09:30                         1 / 3                     2,0 / 3,0     13
+  NVDA   0DTE  10:00                         1 / 2                     1,0 / 2,0     26
+  NVDA   0DTE  10:30                         1 / 2                     1,0 / 2,0     25
+  NVDA   0DTE  11:00                         0 / 2                     1,0 / 2,0     25
+  NVDA   0DTE  11:30                         0 / 2                     1,0 / 2,0     26
+  NVDA   0DTE  12:00                         0 / 2                     1,5 / 2,0     25
+  NVDA   0DTE  12:30                       0,5 / 2                     1,0 / 2,0     25
+  NVDA   0DTE  13:00                         0 / 2                     1,0 / 2,0     27
+  NVDA   0DTE  13:30                         0 / 2                     1,0 / 2,0     26
   NVDA   0DTE  14:00                         0 / 2                     1,0 / 2,0     23
-  NVDA   0DTE  14:30                         0 / 2                     2,0 / 2,1     24
-  NVDA   0DTE  15:00                             -                             -      1
+  NVDA   0DTE  14:30                         0 / 2                     2,0 / 2,1     26
+  NVDA   0DTE  15:00                             -                             -      2
   NVDA 1-7DTE  09:30                       4 / 7,7                     2,0 / 3,0      7
   NVDA 1-7DTE  10:00                         4 / 7                     1,0 / 3,0     14
   NVDA 1-7DTE  10:30                         4 / 6                     1,0 / 2,0     15
@@ -164,18 +166,18 @@ ticker   venc franja strikes normal (tipico / max) spread$ normal (tipico / max)
   NVDA 1-7DTE  14:00                         4 / 5                     1,0 / 2,0     14
   NVDA 1-7DTE  14:30                         3 / 5                     1,0 / 2,0     15
   NVDA 1-7DTE  15:30                         1 / 1                     1,0 / 1,0      1
-  AVGO   0DTE  09:30                       3 / 5,2                    7,0 / 20,4     11
-  AVGO   0DTE  10:00                         2 / 4                    5,5 / 12,1     22
-  AVGO   0DTE  10:30                       2 / 3,7                    6,0 / 10,7     21
-  AVGO   0DTE  11:00                         2 / 3                    5,0 / 10,0     22
-  AVGO   0DTE  11:30                         1 / 3                    4,0 / 10,0     22
-  AVGO   0DTE  12:00                         1 / 2                     5,0 / 8,0     22
-  AVGO   0DTE  12:30                         1 / 2                     4,5 / 9,0     22
-  AVGO   0DTE  13:00                         1 / 2                     5,0 / 9,0     23
-  AVGO   0DTE  13:30                       1 / 2,2                    5,0 / 10,2     22
+  AVGO   0DTE  09:30                         3 / 5                    7,0 / 18,0     12
+  AVGO   0DTE  10:00                         2 / 4                    5,0 / 12,0     24
+  AVGO   0DTE  10:30                       2 / 3,4                    6,0 / 10,4     23
+  AVGO   0DTE  11:00                         2 / 3                    5,0 / 10,0     23
+  AVGO   0DTE  11:30                         1 / 3                    4,0 / 10,0     24
+  AVGO   0DTE  12:00                         1 / 2                     5,0 / 8,0     23
+  AVGO   0DTE  12:30                         1 / 2                     4,0 / 9,0     23
+  AVGO   0DTE  13:00                         1 / 2                     5,0 / 9,0     25
+  AVGO   0DTE  13:30                         1 / 2                     5,0 / 9,9     24
   AVGO   0DTE  14:00                         1 / 2                     5,0 / 9,0     21
-  AVGO   0DTE  14:30                         1 / 2                    7,0 / 10,0     22
-  AVGO   0DTE  15:00                         0 / 0                   12,5 / 12,9      1
+  AVGO   0DTE  14:30                         1 / 2                    7,0 / 10,0     24
+  AVGO   0DTE  15:00                         0 / 0                   12,0 / 12,8      2
   AVGO 1-7DTE  09:30                        7 / 26                    5,5 / 12,5      8
   AVGO 1-7DTE  10:00                      7 / 24,9                    5,0 / 10,9     16
   AVGO 1-7DTE  10:30                      8 / 24,7                    4,0 / 15,4     17
@@ -188,18 +190,18 @@ ticker   venc franja strikes normal (tipico / max) spread$ normal (tipico / max)
   AVGO 1-7DTE  14:00                      7 / 24,8                    4,0 / 12,8     16
   AVGO 1-7DTE  14:30                      6 / 23,7                    4,0 / 13,0     17
   AVGO 1-7DTE  15:30                     2,5 / 2,9                     2,5 / 2,9      1
-    MU   0DTE  09:30                      7 / 14,1                   12,0 / 20,7     12
-    MU   0DTE  10:00                      5,5 / 11                    7,0 / 17,0     24
-    MU   0DTE  10:30                        4 / 10                    5,0 / 13,8     23
-    MU   0DTE  11:00                         3 / 9                    6,0 / 12,0     24
-    MU   0DTE  11:30                         4 / 7                    7,0 / 13,0     24
-    MU   0DTE  12:00                       3 / 7,2                    7,0 / 12,4     24
-    MU   0DTE  12:30                       2 / 6,8                    6,0 / 13,8     24
-    MU   0DTE  13:00                     2,5 / 7,4                    6,5 / 13,0     25
-    MU   0DTE  13:30                       2 / 6,4                    7,0 / 11,0     24
+    MU   0DTE  09:30                    6,5 / 13,5                   12,5 / 20,5     13
+    MU   0DTE  10:00                        5 / 11                    7,0 / 17,3     26
+    MU   0DTE  10:30                        4 / 10                    5,0 / 13,0     25
+    MU   0DTE  11:00                       3 / 8,9                    6,0 / 11,9     25
+    MU   0DTE  11:30                       3 / 6,6                    7,0 / 12,2     26
+    MU   0DTE  12:00                         3 / 7                    7,0 / 12,0     25
+    MU   0DTE  12:30                       2 / 6,4                    6,0 / 13,4     25
+    MU   0DTE  13:00                       2 / 6,6                    7,5 / 13,0     27
+    MU   0DTE  13:30                       2 / 5,6                    7,0 / 11,0     26
     MU   0DTE  14:00                       2 / 6,6                    7,0 / 14,8     23
-    MU   0DTE  14:30                         2 / 4                    7,0 / 12,0     24
-    MU   0DTE  15:00                         2 / 2                     7,0 / 7,0      1
+    MU   0DTE  14:30                         2 / 4                    7,0 / 12,0     26
+    MU   0DTE  15:00                       1 / 1,8                     7,0 / 8,6      2
     MU 1-7DTE  09:30                     20 / 30,1                   10,0 / 42,5      7
     MU 1-7DTE  10:00                     19,5 / 26                    9,0 / 15,1     14
     MU 1-7DTE  10:30                       18 / 28                    7,5 / 21,4     15
@@ -212,18 +214,18 @@ ticker   venc franja strikes normal (tipico / max) spread$ normal (tipico / max)
     MU 1-7DTE  14:00                     18 / 25,3                    6,0 / 10,3     14
     MU 1-7DTE  14:30                     16 / 26,1                    6,0 / 11,0     15
     MU 1-7DTE  15:30                         8 / 8                    8,0 / 10,4      1
-   AMD   0DTE  09:30                         4 / 8                   20,5 / 47,2     12
-   AMD   0DTE  10:00                       3 / 5,3                   15,0 / 31,0     24
-   AMD   0DTE  10:30                         2 / 4                   13,0 / 25,5     23
-   AMD   0DTE  11:00                         2 / 4                   13,0 / 19,3     24
-   AMD   0DTE  11:30                       1,5 / 4                   10,5 / 17,0     24
-   AMD   0DTE  12:00                         1 / 3                    9,0 / 16,5     24
-   AMD   0DTE  12:30                         1 / 3                   11,0 / 17,7     24
-   AMD   0DTE  13:00                       1 / 2,4                   12,0 / 22,4     25
-   AMD   0DTE  13:30                         1 / 3                   12,0 / 18,0     24
+   AMD   0DTE  09:30                         4 / 8                   21,5 / 46,0     13
+   AMD   0DTE  10:00                         3 / 5                   15,0 / 30,9     26
+   AMD   0DTE  10:30                         2 / 4                   12,5 / 23,5     25
+   AMD   0DTE  11:00                         2 / 4                   13,0 / 19,1     25
+   AMD   0DTE  11:30                         1 / 4                   11,0 / 18,0     26
+   AMD   0DTE  12:00                         1 / 3                    9,0 / 16,3     25
+   AMD   0DTE  12:30                         1 / 3                   11,0 / 17,5     25
+   AMD   0DTE  13:00                         1 / 2                   12,0 / 20,0     27
+   AMD   0DTE  13:30                         1 / 3                   12,0 / 18,2     26
    AMD   0DTE  14:00                       0 / 2,7                   11,0 / 19,0     23
-   AMD   0DTE  14:30                       1 / 1,6                   11,0 / 16,6     24
-   AMD   0DTE  15:00                         1 / 1                   10,0 / 10,0      1
+   AMD   0DTE  14:30                       0 / 1,2                   10,0 / 17,2     26
+   AMD   0DTE  15:00                       0 / 0,8                   10,0 / 13,2      2
    AMD 1-7DTE  09:30                   11,5 / 15,4                   30,0 / 39,5      7
    AMD 1-7DTE  10:00                     10,5 / 13                   19,0 / 27,6     14
    AMD 1-7DTE  10:30                       10 / 13                   15,0 / 31,2     15
@@ -236,18 +238,18 @@ ticker   venc franja strikes normal (tipico / max) spread$ normal (tipico / max)
    AMD 1-7DTE  14:00                      9 / 10,3                   15,0 / 25,3     14
    AMD 1-7DTE  14:30                      8,5 / 11                   15,0 / 25,4     15
    AMD 1-7DTE  15:30                         4 / 4                   16,5 / 19,3      1
-  MSFT   0DTE  09:30                         2 / 4                   10,0 / 16,7     12
-  MSFT   0DTE  10:00                       1,5 / 3                    7,0 / 10,0     24
-  MSFT   0DTE  10:30                         1 / 2                     4,5 / 7,7     23
-  MSFT   0DTE  11:00                         1 / 2                     5,0 / 8,0     24
-  MSFT   0DTE  11:30                         1 / 2                     5,0 / 7,0     24
-  MSFT   0DTE  12:00                         1 / 2                    7,0 / 13,0     24
-  MSFT   0DTE  12:30                         1 / 2                    6,0 / 10,0     24
-  MSFT   0DTE  13:00                         1 / 1                     5,0 / 8,3     25
-  MSFT   0DTE  13:30                         0 / 2                     5,0 / 8,0     24
+  MSFT   0DTE  09:30                         2 / 4                    9,0 / 16,5     13
+  MSFT   0DTE  10:00                         1 / 3                    7,0 / 10,0     26
+  MSFT   0DTE  10:30                         1 / 2                     4,0 / 7,5     25
+  MSFT   0DTE  11:00                         1 / 2                     5,0 / 8,0     25
+  MSFT   0DTE  11:30                         1 / 2                     5,0 / 7,0     26
+  MSFT   0DTE  12:00                         1 / 2                    7,0 / 13,0     25
+  MSFT   0DTE  12:30                         1 / 2                    6,0 / 10,0     25
+  MSFT   0DTE  13:00                         1 / 1                     5,0 / 8,9     27
+  MSFT   0DTE  13:30                         0 / 2                     5,0 / 8,2     26
   MSFT   0DTE  14:00                       0 / 1,9                     6,0 / 9,0     23
-  MSFT   0DTE  14:30                         1 / 2                    5,5 / 11,3     24
-  MSFT   0DTE  15:00                         0 / 0                     9,0 / 9,0      1
+  MSFT   0DTE  14:30                         1 / 2                    6,0 / 11,0     26
+  MSFT   0DTE  15:00                         0 / 0                     9,0 / 9,0      2
   MSFT 1-7DTE  09:30                       5 / 6,7                   10,0 / 21,8      7
   MSFT 1-7DTE  10:00                         5 / 6                    8,5 / 13,0     14
   MSFT 1-7DTE  10:30                         5 / 6                    8,5 / 11,0     15
@@ -260,17 +262,18 @@ ticker   venc franja strikes normal (tipico / max) spread$ normal (tipico / max)
   MSFT 1-7DTE  14:00                         4 / 5                     7,0 / 9,3     14
   MSFT 1-7DTE  14:30                         4 / 5                    6,5 / 11,3     15
   MSFT 1-7DTE  15:30                     1,5 / 1,9                     7,0 / 7,8      1
-  PLTR   0DTE  09:30                         0 / 1                   23,0 / 33,0      5
-  PLTR   0DTE  10:00                         0 / 0                   14,0 / 21,0     10
-  PLTR   0DTE  10:30                         0 / 0                   12,0 / 17,6      9
-  PLTR   0DTE  11:00                         0 / 0                   16,0 / 17,3     10
-  PLTR   0DTE  11:30                         0 / 0                   12,0 / 18,0     10
-  PLTR   0DTE  12:00                         0 / 0                   14,0 / 14,8     10
-  PLTR   0DTE  12:30                         0 / 0                   14,0 / 18,4     10
-  PLTR   0DTE  13:00                         0 / 0                   19,0 / 19,8     11
-  PLTR   0DTE  13:30                         0 / 0                    9,0 / 16,2      6
+  PLTR   0DTE  09:30                       0 / 0,8                   20,0 / 32,6      6
+  PLTR   0DTE  10:00                         0 / 0                   14,0 / 21,0     12
+  PLTR   0DTE  10:30                         0 / 0                   12,0 / 16,8     11
+  PLTR   0DTE  11:00                         0 / 0                   16,0 / 17,3     11
+  PLTR   0DTE  11:30                         0 / 0                   12,0 / 17,2     12
+  PLTR   0DTE  12:00                         0 / 0                   14,5 / 16,4     11
+  PLTR   0DTE  12:30                         0 / 0                   14,0 / 18,4     11
+  PLTR   0DTE  13:00                         0 / 0                   19,0 / 19,8     13
+  PLTR   0DTE  13:30                         0 / 0                    9,0 / 16,0      8
   PLTR   0DTE  14:00                         0 / 0                   16,0 / 20,8      6
-  PLTR   0DTE  14:30                         0 / 0                   21,0 / 33,8      6
+  PLTR   0DTE  14:30                         0 / 0                   21,0 / 33,8      8
+  PLTR   0DTE  15:00                             -                             -      1
   PLTR 1-7DTE  09:30                         1 / 3                   17,0 / 24,0     19
   PLTR 1-7DTE  10:00                         1 / 3                   10,0 / 17,0     38
   PLTR 1-7DTE  10:30                         1 / 2                    9,0 / 14,0     38
@@ -284,17 +287,18 @@ ticker   venc franja strikes normal (tipico / max) spread$ normal (tipico / max)
   PLTR 1-7DTE  14:30                         1 / 2                    7,0 / 12,0     41
   PLTR 1-7DTE  15:00                         0 / 0                     9,0 / 9,0      1
   PLTR 1-7DTE  15:30                         0 / 0                     6,5 / 8,5      1
-  ORCL   0DTE  09:30                     0,5 / 1,3                   14,5 / 27,0      5
-  ORCL   0DTE  10:00                         0 / 1                   10,5 / 18,0     10
-  ORCL   0DTE  10:30                         0 / 1                   10,0 / 13,6      9
-  ORCL   0DTE  11:00                         0 / 0                    7,0 / 25,8     10
-  ORCL   0DTE  11:30                         0 / 1                    7,0 / 28,4     10
-  ORCL   0DTE  12:00                         0 / 0                    6,5 / 11,5     10
-  ORCL   0DTE  12:30                         0 / 0                     5,0 / 7,8     10
-  ORCL   0DTE  13:00                         0 / 0                    5,0 / 16,2     11
-  ORCL   0DTE  13:30                         0 / 0                   36,0 / 36,0      6
+  ORCL   0DTE  09:30                       1 / 1,2                   15,0 / 26,6      6
+  ORCL   0DTE  10:00                         0 / 1                   10,0 / 18,0     12
+  ORCL   0DTE  10:30                         0 / 1                   11,0 / 14,6     11
+  ORCL   0DTE  11:00                         0 / 0                    7,0 / 25,8     11
+  ORCL   0DTE  11:30                         0 / 1                    8,0 / 20,2     12
+  ORCL   0DTE  12:00                         0 / 0                    6,5 / 11,5     11
+  ORCL   0DTE  12:30                         0 / 0                     5,0 / 7,8     11
+  ORCL   0DTE  13:00                         0 / 0                    5,0 / 16,2     13
+  ORCL   0DTE  13:30                         0 / 0                   36,0 / 36,0      8
   ORCL   0DTE  14:00                         0 / 0                   16,0 / 38,4      6
-  ORCL   0DTE  14:30                             -                             -      6
+  ORCL   0DTE  14:30                             -                             -      8
+  ORCL   0DTE  15:00                             -                             -      1
   ORCL 1-7DTE  09:30                       5 / 9,4                   14,0 / 24,0     19
   ORCL 1-7DTE  10:00                         4 / 8                   10,0 / 19,0     38
   ORCL 1-7DTE  10:30                         4 / 8                    8,0 / 13,6     38
@@ -308,17 +312,18 @@ ticker   venc franja strikes normal (tipico / max) spread$ normal (tipico / max)
   ORCL 1-7DTE  14:30                         3 / 7                    8,0 / 13,0     41
   ORCL 1-7DTE  15:00                     0,5 / 0,9                     8,0 / 8,8      1
   ORCL 1-7DTE  15:30                         1 / 1                     6,5 / 6,9      1
-  GOOG   0DTE  09:30                     0,5 / 2,3                   16,5 / 32,9      4
-  GOOG   0DTE  10:00                       0 / 1,6                    6,0 / 12,6      8
-  GOOG   0DTE  10:30                       1 / 1,9                    7,5 / 10,9      7
-  GOOG   0DTE  11:00                         0 / 1                    8,0 / 13,0      8
-  GOOG   0DTE  11:30                         0 / 1                    8,5 / 19,4      8
-  GOOG   0DTE  12:00                         0 / 1                   10,0 / 20,5      8
-  GOOG   0DTE  12:30                         0 / 1                    7,0 / 13,8      8
-  GOOG   0DTE  13:00                         0 / 1                    9,0 / 35,6      9
-  GOOG   0DTE  13:30                         0 / 1                     7,0 / 8,4      6
+  GOOG   0DTE  09:30                     0,5 / 2,1                   16,5 / 28,3      5
+  GOOG   0DTE  10:00                       0 / 1,2                    9,0 / 13,4     10
+  GOOG   0DTE  10:30                       1 / 1,6                    8,0 / 11,6      9
+  GOOG   0DTE  11:00                         0 / 1                    8,0 / 13,0      9
+  GOOG   0DTE  11:30                         0 / 1                    8,5 / 18,6     10
+  GOOG   0DTE  12:00                         0 / 1                   10,0 / 19,5      9
+  GOOG   0DTE  12:30                         0 / 1                    7,0 / 15,2      9
+  GOOG   0DTE  13:00                         0 / 1                    9,0 / 21,2     11
+  GOOG   0DTE  13:30                         0 / 1                     7,0 / 9,8      8
   GOOG   0DTE  14:00                         0 / 1                     6,0 / 8,2      6
-  GOOG   0DTE  14:30                         0 / 1                    8,5 / 11,3      6
+  GOOG   0DTE  14:30                         0 / 1                    8,5 / 11,3      8
+  GOOG   0DTE  15:00                         0 / 0                   14,0 / 14,0      1
   GOOG 1-7DTE  09:30                         3 / 6                   17,5 / 32,3     15
   GOOG 1-7DTE  10:00                         3 / 6                   11,5 / 17,1     30
   GOOG 1-7DTE  10:30                         3 / 5                    9,0 / 13,0     31
@@ -332,18 +337,18 @@ ticker   venc franja strikes normal (tipico / max) spread$ normal (tipico / max)
   GOOG 1-7DTE  14:30                         2 / 5                    9,0 / 15,0     33
   GOOG 1-7DTE  15:00                         1 / 1                   11,0 / 11,8      1
   GOOG 1-7DTE  15:30                         2 / 2                     7,0 / 7,8      1
-  META   0DTE  09:30                         4 / 8                   12,0 / 25,0     12
-  META   0DTE  10:00                         4 / 6                    9,0 / 15,0     24
-  META   0DTE  10:30                         3 / 5                    8,0 / 15,9     23
-  META   0DTE  11:00                         3 / 4                    7,0 / 13,6     24
-  META   0DTE  11:30                         2 / 4                    6,0 / 12,1     24
-  META   0DTE  12:00                         2 / 4                    8,0 / 13,2     24
-  META   0DTE  12:30                         2 / 3                    7,0 / 12,0     24
-  META   0DTE  13:00                         2 / 3                    7,0 / 13,1     25
-  META   0DTE  13:30                         2 / 3                    7,0 / 12,0     24
+  META   0DTE  09:30                       4 / 7,8                   12,0 / 30,6     13
+  META   0DTE  10:00                         3 / 6                    9,0 / 16,0     26
+  META   0DTE  10:30                         3 / 5                    8,0 / 17,0     25
+  META   0DTE  11:00                         3 / 4                    7,0 / 13,6     25
+  META   0DTE  11:30                         2 / 4                    6,0 / 12,8     26
+  META   0DTE  12:00                         2 / 4                    8,0 / 13,4     25
+  META   0DTE  12:30                         2 / 3                    7,0 / 12,0     25
+  META   0DTE  13:00                         2 / 3                    7,0 / 13,0     27
+  META   0DTE  13:30                         2 / 3                    7,0 / 12,0     26
   META   0DTE  14:00                       1 / 2,7                    8,5 / 12,0     23
-  META   0DTE  14:30                         1 / 3                    9,0 / 12,0     24
-  META   0DTE  15:00                         1 / 1                     9,0 / 9,0      1
+  META   0DTE  14:30                         1 / 3                    9,0 / 12,9     26
+  META   0DTE  15:00                         1 / 1                     8,5 / 8,9      2
   META 1-7DTE  09:30                    8,5 / 16,4                   10,0 / 21,6      7
   META 1-7DTE  10:00                       10 / 13                    7,0 / 16,3     14
   META 1-7DTE  10:30                    9,5 / 12,1                    6,5 / 17,2     15
@@ -356,17 +361,18 @@ ticker   venc franja strikes normal (tipico / max) spread$ normal (tipico / max)
   META 1-7DTE  14:00                      8 / 10,4                    8,0 / 21,0     14
   META 1-7DTE  14:30                      7 / 10,1                    6,5 / 22,0     15
   META 1-7DTE  15:30                         4 / 4                     6,5 / 6,9      1
-  NFLX   0DTE  09:30                      0 / 80,5                   19,5 / 36,5      5
-  NFLX   0DTE  10:00                       0 / 115                    3,0 / 38,0     10
-  NFLX   0DTE  10:30                      0 / 57,5                    5,5 / 23,0      9
-  NFLX   0DTE  11:00                       0 / 114                    6,0 / 38,0     10
-  NFLX   0DTE  11:30                       0 / 114                   11,0 / 38,0     10
-  NFLX   0DTE  12:00                       0 / 114                    5,0 / 38,0     10
-  NFLX   0DTE  12:30                     0,5 / 114                   10,5 / 38,0     10
-  NFLX   0DTE  13:00                       0 / 114                   20,0 / 38,0     11
-  NFLX   0DTE  13:30                       0 / 114                    3,0 / 38,0      6
+  NFLX   0DTE  09:30                        0 / 69                    6,0 / 36,0      6
+  NFLX   0DTE  10:00                       0 / 115                    3,0 / 38,0     12
+  NFLX   0DTE  10:30                      0 / 34,5                    4,5 / 17,0     11
+  NFLX   0DTE  11:00                       0 / 114                    6,0 / 38,0     11
+  NFLX   0DTE  11:30                       0 / 114                   11,0 / 38,0     12
+  NFLX   0DTE  12:00                       0 / 114                    5,0 / 38,0     11
+  NFLX   0DTE  12:30                     0,5 / 114                   10,5 / 38,0     11
+  NFLX   0DTE  13:00                       0 / 114                   17,0 / 38,0     13
+  NFLX   0DTE  13:30                       0 / 114                    3,0 / 38,0      8
   NFLX   0DTE  14:00                     114 / 114                   38,0 / 38,0      6
-  NFLX   0DTE  14:30                     114 / 114                   38,0 / 38,0      6
+  NFLX   0DTE  14:30                     114 / 114                   38,0 / 38,0      8
+  NFLX   0DTE  15:00                             -                             -      1
   NFLX 1-7DTE  09:30                       1 / 1,8                     5,0 / 9,0     19
   NFLX 1-7DTE  10:00                         1 / 1                     2,0 / 5,0     38
   NFLX 1-7DTE  10:30                         1 / 1                     2,0 / 4,0     38
@@ -380,18 +386,18 @@ ticker   venc franja strikes normal (tipico / max) spread$ normal (tipico / max)
   NFLX 1-7DTE  14:30                         0 / 1                     3,0 / 5,0     41
   NFLX 1-7DTE  15:00                         0 / 0                     9,0 / 9,0      1
   NFLX 1-7DTE  15:30                         0 / 0                     2,0 / 2,0      1
-  AAPL   0DTE  09:30                         1 / 2                     3,0 / 6,0     12
-  AAPL   0DTE  10:00                         1 / 1                     2,0 / 4,0     24
-  AAPL   0DTE  10:30                         1 / 1                     2,0 / 3,9     23
-  AAPL   0DTE  11:00                         0 / 1                     2,0 / 3,0     24
-  AAPL   0DTE  11:30                         0 / 1                     3,0 / 4,1     24
-  AAPL   0DTE  12:00                         0 / 1                     2,0 / 3,4     24
-  AAPL   0DTE  12:30                         0 / 1                     3,0 / 5,0     24
-  AAPL   0DTE  13:00                         0 / 1                     2,0 / 4,4     25
-  AAPL   0DTE  13:30                         0 / 1                     2,0 / 4,0     24
+  AAPL   0DTE  09:30                         1 / 2                     3,0 / 6,0     13
+  AAPL   0DTE  10:00                         1 / 1                     2,0 / 4,0     26
+  AAPL   0DTE  10:30                         1 / 1                     2,0 / 3,7     25
+  AAPL   0DTE  11:00                         0 / 1                     2,5 / 3,0     25
+  AAPL   0DTE  11:30                         0 / 1                     3,0 / 4,0     26
+  AAPL   0DTE  12:00                         0 / 1                     2,0 / 3,4     25
+  AAPL   0DTE  12:30                         0 / 1                     3,0 / 5,0     25
+  AAPL   0DTE  13:00                         0 / 1                     2,0 / 4,2     27
+  AAPL   0DTE  13:30                         0 / 1                     2,0 / 4,0     26
   AAPL   0DTE  14:00                         0 / 1                     3,0 / 4,8     23
-  AAPL   0DTE  14:30                         0 / 1                     3,0 / 4,3     24
-  AAPL   0DTE  15:00                             -                             -      1
+  AAPL   0DTE  14:30                         0 / 1                     3,0 / 5,2     26
+  AAPL   0DTE  15:00                         0 / 0                     1,0 / 1,0      2
   AAPL 1-7DTE  09:30                         2 / 3                     3,5 / 5,7      7
   AAPL 1-7DTE  10:00                         2 / 3                     3,0 / 4,0     14
   AAPL 1-7DTE  10:30                         2 / 3                     2,0 / 4,0     15
@@ -410,17 +416,18 @@ ticker   venc franja strikes normal (tipico / max) spread$ normal (tipico / max)
    CAT 1-7DTE  11:00                   21,5 / 22,7                   35,5 / 39,9      1
    CAT 1-7DTE  12:00                     21,5 / 24                  91,0 / 108,5      3
    CAT 1-7DTE  12:30                       20 / 24                 101,5 / 108,0      2
-   WMT   0DTE  09:30                         0 / 0                   19,0 / 26,2      5
-   WMT   0DTE  10:00                         0 / 0                   10,5 / 12,0     10
-   WMT   0DTE  10:30                         0 / 0                    6,0 / 12,4      9
-   WMT   0DTE  11:00                             -                             -     10
-   WMT   0DTE  11:30                         0 / 0                     5,0 / 6,4     10
-   WMT   0DTE  12:00                         0 / 0                   15,0 / 23,0     10
-   WMT   0DTE  12:30                         0 / 0                   11,0 / 11,0     10
-   WMT   0DTE  13:00                         0 / 0                     5,0 / 5,0     11
-   WMT   0DTE  13:30                         0 / 0                   11,0 / 14,2      6
+   WMT   0DTE  09:30                         0 / 0                   28,0 / 32,0      6
+   WMT   0DTE  10:00                         0 / 0                   10,5 / 12,0     12
+   WMT   0DTE  10:30                         0 / 0                    6,0 / 12,4     11
+   WMT   0DTE  11:00                             -                             -     11
+   WMT   0DTE  11:30                         0 / 0                     5,0 / 6,4     12
+   WMT   0DTE  12:00                         0 / 0                   15,0 / 23,0     11
+   WMT   0DTE  12:30                         0 / 0                   11,0 / 11,0     11
+   WMT   0DTE  13:00                         0 / 0                     5,0 / 5,0     13
+   WMT   0DTE  13:30                         0 / 0                   11,0 / 14,2      8
    WMT   0DTE  14:00                         0 / 0                     3,0 / 3,0      6
-   WMT   0DTE  14:30                             -                             -      6
+   WMT   0DTE  14:30                             -                             -      8
+   WMT   0DTE  15:00                             -                             -      1
    WMT 1-7DTE  09:30                         1 / 2                   11,0 / 19,4     19
    WMT 1-7DTE  10:00                         1 / 2                    7,0 / 14,0     38
    WMT 1-7DTE  10:30                         1 / 2                     6,0 / 9,2     38
@@ -434,17 +441,18 @@ ticker   venc franja strikes normal (tipico / max) spread$ normal (tipico / max)
    WMT 1-7DTE  14:30                         1 / 1                    6,0 / 11,0     41
    WMT 1-7DTE  15:00                         0 / 0                   15,0 / 15,0      1
    WMT 1-7DTE  15:30                         0 / 0                     8,0 / 8,0      1
-   LOW   0DTE  09:30                       0 / 0,7                 197,5 / 254,0      5
-   LOW   0DTE  10:00                         0 / 0                 175,0 / 269,5     10
-   LOW   0DTE  10:30                       0 / 5,8                 200,0 / 270,0      9
-   LOW   0DTE  11:00                        0 / 24                 170,0 / 210,0     10
-   LOW   0DTE  11:30                        0 / 24                 165,0 / 207,5     10
-   LOW   0DTE  12:00                      0 / 24,1                 195,0 / 226,5     10
-   LOW   0DTE  12:30                         0 / 0                 147,5 / 221,5     10
-   LOW   0DTE  13:00                        0 / 25                 200,0 / 275,0     11
-   LOW   0DTE  13:30                     12,5 / 25                 230,0 / 274,0      6
+   LOW   0DTE  09:30                       0 / 0,7                 197,5 / 254,0      6
+   LOW   0DTE  10:00                         0 / 0                 150,0 / 268,5     12
+   LOW   0DTE  10:30                         0 / 1                 165,0 / 270,0     11
+   LOW   0DTE  11:00                      0 / 21,7                 165,0 / 209,0     11
+   LOW   0DTE  11:30                        0 / 24                 155,0 / 202,5     12
+   LOW   0DTE  12:00                        0 / 24                 190,0 / 225,0     11
+   LOW   0DTE  12:30                         0 / 0                 150,0 / 232,0     11
+   LOW   0DTE  13:00                        0 / 25                 200,0 / 275,0     13
+   LOW   0DTE  13:30                        0 / 25                 200,0 / 270,0      8
    LOW   0DTE  14:00                       25 / 25                 200,0 / 200,0      6
-   LOW   0DTE  14:30                     12,5 / 25                 200,0 / 217,5      6
+   LOW   0DTE  14:30                     12,5 / 25                 200,0 / 217,5      8
+   LOW   0DTE  15:00                             -                             -      1
    LOW 1-7DTE  09:30                         1 / 2                 185,0 / 253,0     19
    LOW 1-7DTE  10:00                         1 / 2                 120,0 / 254,0     38
    LOW 1-7DTE  10:30                         1 / 2                  92,5 / 177,5     38
@@ -458,17 +466,18 @@ ticker   venc franja strikes normal (tipico / max) spread$ normal (tipico / max)
    LOW 1-7DTE  14:30                         1 / 2                  60,0 / 125,0     41
    LOW 1-7DTE  15:00                         0 / 0                 120,0 / 120,0      1
    LOW 1-7DTE  15:30                         0 / 0                   30,0 / 30,0      1
-    HD   0DTE  09:30                       0 / 4,6                  39,5 / 181,9      5
-    HD   0DTE  10:00                         0 / 1                  22,0 / 108,2     10
-    HD   0DTE  10:30                         0 / 0                  30,5 / 134,3      9
-    HD   0DTE  11:00                         0 / 0                  12,0 / 104,0     10
-    HD   0DTE  11:30                         0 / 0                   25,0 / 53,0     10
-    HD   0DTE  12:00                         0 / 0                   28,0 / 78,2     10
-    HD   0DTE  12:30                         0 / 0                   18,0 / 49,0     10
-    HD   0DTE  13:00                         0 / 0                   25,0 / 33,0     11
-    HD   0DTE  13:30                         0 / 0                  91,0 / 106,2      6
+    HD   0DTE  09:30                       0 / 3,4                  38,0 / 146,6      6
+    HD   0DTE  10:00                         0 / 1                  22,0 / 108,2     12
+    HD   0DTE  10:30                         0 / 0                  25,0 / 134,0     11
+    HD   0DTE  11:00                         0 / 0                  12,0 / 104,0     11
+    HD   0DTE  11:30                         0 / 0                   25,0 / 53,0     12
+    HD   0DTE  12:00                         0 / 0                   28,0 / 78,2     11
+    HD   0DTE  12:30                         0 / 0                   18,0 / 49,0     11
+    HD   0DTE  13:00                         0 / 0                   21,0 / 32,0     13
+    HD   0DTE  13:30                         0 / 0                  91,0 / 106,2      8
     HD   0DTE  14:00                         0 / 0                 140,0 / 164,0      6
-    HD   0DTE  14:30                             -                             -      6
+    HD   0DTE  14:30                         0 / 0                   14,0 / 14,0      8
+    HD   0DTE  15:00                             -                             -      1
     HD 1-7DTE  09:30                       2 / 3,6                  51,0 / 123,6     19
     HD 1-7DTE  10:00                         1 / 3                  32,5 / 102,5     38
     HD 1-7DTE  10:30                         1 / 3                  29,0 / 107,6     38
@@ -482,17 +491,18 @@ ticker   venc franja strikes normal (tipico / max) spread$ normal (tipico / max)
     HD 1-7DTE  14:30                         1 / 3                   19,0 / 62,5     41
     HD 1-7DTE  15:00                         0 / 0                   42,5 / 59,7      1
     HD 1-7DTE  15:30                         0 / 0                   14,0 / 14,0      1
-  UBER   0DTE  09:30                         0 / 0                   14,0 / 17,8      5
-  UBER   0DTE  10:00                         0 / 0                    6,0 / 12,6     10
-  UBER   0DTE  10:30                         0 / 0                     5,0 / 8,0      9
-  UBER   0DTE  11:00                         0 / 0                     6,0 / 8,9     10
-  UBER   0DTE  11:30                         0 / 0                    6,5 / 23,0     10
-  UBER   0DTE  12:00                         0 / 0                    6,0 / 18,0     10
-  UBER   0DTE  12:30                         0 / 0                    6,0 / 14,6     10
-  UBER   0DTE  13:00                         0 / 0                   10,5 / 26,8     11
-  UBER   0DTE  13:30                         0 / 0                     8,0 / 9,8      6
+  UBER   0DTE  09:30                         0 / 0                   13,0 / 17,4      6
+  UBER   0DTE  10:00                         0 / 0                    6,0 / 12,6     12
+  UBER   0DTE  10:30                         0 / 0                     4,0 / 8,0     11
+  UBER   0DTE  11:00                         0 / 0                     6,0 / 8,6     11
+  UBER   0DTE  11:30                         0 / 0                    6,0 / 22,4     12
+  UBER   0DTE  12:00                         0 / 0                    5,0 / 16,5     11
+  UBER   0DTE  12:30                         0 / 0                    6,5 / 13,2     11
+  UBER   0DTE  13:00                         0 / 0                   10,5 / 23,6     13
+  UBER   0DTE  13:30                         0 / 0                    8,0 / 13,2      8
   UBER   0DTE  14:00                         0 / 0                     5,0 / 5,0      6
-  UBER   0DTE  14:30                         0 / 0                   10,0 / 12,4      6
+  UBER   0DTE  14:30                         0 / 0                   10,0 / 12,4      8
+  UBER   0DTE  15:00                             -                             -      1
   UBER 1-7DTE  09:30                         1 / 2                    9,5 / 19,4     19
   UBER 1-7DTE  10:00                         1 / 2                    6,0 / 10,0     38
   UBER 1-7DTE  10:30                         1 / 2                     4,0 / 8,0     38
@@ -506,17 +516,18 @@ ticker   venc franja strikes normal (tipico / max) spread$ normal (tipico / max)
   UBER 1-7DTE  14:30                         1 / 2                    4,5 / 10,5     41
   UBER 1-7DTE  15:00                         0 / 0                     8,0 / 8,0      1
   UBER 1-7DTE  15:30                         0 / 0                     4,0 / 4,0      1
-  LYFT   0DTE  09:30                       0 / 0,5                   53,5 / 69,5      5
-  LYFT   0DTE  10:00                         0 / 0                   42,5 / 74,0     10
-  LYFT   0DTE  10:30                         0 / 0                   33,0 / 33,6      9
-  LYFT   0DTE  11:00                         0 / 0                   24,0 / 24,0     10
-  LYFT   0DTE  11:30                         0 / 0                   20,0 / 28,0     10
-  LYFT   0DTE  12:00                         0 / 0                   11,0 / 26,2     10
-  LYFT   0DTE  12:30                         0 / 0                   34,0 / 34,0     10
-  LYFT   0DTE  13:00                         0 / 0                   20,0 / 20,0     11
-  LYFT   0DTE  13:30                             -                             -      6
+  LYFT   0DTE  09:30                       0 / 0,3                   52,5 / 67,7      6
+  LYFT   0DTE  10:00                         0 / 0                   18,0 / 73,0     12
+  LYFT   0DTE  10:30                         0 / 0                   14,0 / 33,4     11
+  LYFT   0DTE  11:00                         0 / 0                   24,0 / 24,0     11
+  LYFT   0DTE  11:30                         0 / 0                   20,0 / 28,0     12
+  LYFT   0DTE  12:00                         0 / 0                   10,5 / 24,3     11
+  LYFT   0DTE  12:30                         0 / 0                   34,0 / 34,0     11
+  LYFT   0DTE  13:00                         0 / 0                   20,0 / 22,4     13
+  LYFT   0DTE  13:30                         0 / 0                   12,0 / 12,0      8
   LYFT   0DTE  14:00                             -                             -      6
-  LYFT   0DTE  14:30                         0 / 0                   50,0 / 50,0      6
+  LYFT   0DTE  14:30                         0 / 0                   50,0 / 50,0      8
+  LYFT   0DTE  15:00                             -                             -      1
   LYFT 1-7DTE  09:30                       0 / 1,2                   32,0 / 58,0     19
   LYFT 1-7DTE  10:00                         0 / 1                   14,0 / 31,7     38
   LYFT 1-7DTE  10:30                         0 / 1                   10,0 / 29,0     38
@@ -530,17 +541,18 @@ ticker   venc franja strikes normal (tipico / max) spread$ normal (tipico / max)
   LYFT 1-7DTE  14:30                         0 / 0                    7,5 / 19,1     41
   LYFT 1-7DTE  15:00                         0 / 0                     8,0 / 8,0      1
   LYFT 1-7DTE  15:30                         0 / 0                   11,0 / 11,0      1
-  DASH   0DTE  09:30                       0 / 0,8                 189,0 / 297,8      5
-  DASH   0DTE  10:00                       0 / 0,3                 175,0 / 284,0     10
-  DASH   0DTE  10:30                         0 / 0                 179,0 / 194,2      9
-  DASH   0DTE  11:00                         0 / 0                 179,0 / 284,0     10
-  DASH   0DTE  11:30                         0 / 0                 208,0 / 208,0     10
-  DASH   0DTE  12:00                         0 / 0                 169,5 / 172,3     10
-  DASH   0DTE  12:30                         0 / 0                 173,5 / 205,0     10
-  DASH   0DTE  13:00                         0 / 0                 211,0 / 211,0     11
-  DASH   0DTE  13:30                         0 / 0                 211,0 / 211,0      6
+  DASH   0DTE  09:30                       0 / 0,8                 189,0 / 297,8      6
+  DASH   0DTE  10:00                       0 / 0,3                 175,0 / 284,0     12
+  DASH   0DTE  10:30                         0 / 0                 179,0 / 259,0     11
+  DASH   0DTE  11:00                         0 / 0                 179,0 / 284,0     11
+  DASH   0DTE  11:30                         0 / 0                 208,0 / 208,0     12
+  DASH   0DTE  12:00                         0 / 0                 169,5 / 172,3     11
+  DASH   0DTE  12:30                         0 / 0                 173,5 / 205,0     11
+  DASH   0DTE  13:00                         0 / 0                 211,0 / 211,0     13
+  DASH   0DTE  13:30                         0 / 0                 172,5 / 211,0      8
   DASH   0DTE  14:00                         0 / 0                 211,0 / 211,0      6
-  DASH   0DTE  14:30                         0 / 0                 209,0 / 209,0      6
+  DASH   0DTE  14:30                         0 / 0                 209,0 / 209,0      8
+  DASH   0DTE  15:00                             -                             -      1
   DASH 1-7DTE  09:30                       1 / 3,8                 176,0 / 275,4     19
   DASH 1-7DTE  10:00                         1 / 3                 141,0 / 244,0     38
   DASH 1-7DTE  10:30                       1 / 2,9                  97,5 / 176,9     38
@@ -554,17 +566,18 @@ ticker   venc franja strikes normal (tipico / max) spread$ normal (tipico / max)
   DASH 1-7DTE  14:30                         1 / 2                  57,0 / 113,4     41
   DASH 1-7DTE  15:00                         0 / 0                 126,0 / 126,0      1
   DASH 1-7DTE  15:30                         0 / 0                 107,5 / 110,3      1
-   NOW   0DTE  09:30                       0,5 / 1                   16,5 / 22,0      4
-   NOW   0DTE  10:00                       0 / 0,3                   11,5 / 33,3      8
-   NOW   0DTE  10:30                       0 / 0,8                   11,0 / 26,2      7
-   NOW   0DTE  11:00                         0 / 0                   11,0 / 22,4      8
-   NOW   0DTE  11:30                         0 / 0                    7,0 / 34,6      8
-   NOW   0DTE  12:00                         0 / 0                     7,0 / 7,7      8
-   NOW   0DTE  12:30                         0 / 0                     7,0 / 7,0      8
-   NOW   0DTE  13:00                         0 / 0                   30,5 / 34,0      9
-   NOW   0DTE  13:30                         0 / 0                    8,0 / 31,2      6
+   NOW   0DTE  09:30                         0 / 1                   22,0 / 34,6      5
+   NOW   0DTE  10:00                       0 / 0,2                   12,0 / 32,2     10
+   NOW   0DTE  10:30                       0 / 0,7                   20,5 / 34,2      9
+   NOW   0DTE  11:00                         0 / 0                   11,0 / 22,4      9
+   NOW   0DTE  11:30                         0 / 0                    7,0 / 34,6     10
+   NOW   0DTE  12:00                         0 / 0                     7,0 / 7,7      9
+   NOW   0DTE  12:30                         0 / 0                     7,0 / 7,0      9
+   NOW   0DTE  13:00                         0 / 0                   30,5 / 34,0     11
+   NOW   0DTE  13:30                         0 / 0                    8,0 / 31,2      8
    NOW   0DTE  14:00                         0 / 0                    6,0 / 31,6      6
-   NOW   0DTE  14:30                         0 / 0                     8,0 / 8,0      6
+   NOW   0DTE  14:30                         0 / 0                     8,0 / 8,0      8
+   NOW   0DTE  15:00                             -                             -      1
    NOW 1-7DTE  09:30                         2 / 5                   21,5 / 57,9     15
    NOW 1-7DTE  10:00                         2 / 5                   13,0 / 23,1     30
    NOW 1-7DTE  10:30                         2 / 4                   11,0 / 23,0     31
@@ -578,17 +591,18 @@ ticker   venc franja strikes normal (tipico / max) spread$ normal (tipico / max)
    NOW 1-7DTE  14:30                         2 / 5                    9,0 / 17,0     33
    NOW 1-7DTE  15:00                         0 / 0                   24,0 / 29,6      1
    NOW 1-7DTE  15:30                         1 / 1                     3,0 / 3,0      1
-   IBM   0DTE  09:30                       1 / 2,6                  74,0 / 103,6      4
-   IBM   0DTE  10:00                       0 / 1,2                   72,0 / 96,8      8
-   IBM   0DTE  10:30                       0,5 / 1                   40,0 / 53,9      7
-   IBM   0DTE  11:00                       0 / 4,4                  52,0 / 110,4      8
-   IBM   0DTE  11:30                       0 / 0,3                   36,5 / 58,9      8
-   IBM   0DTE  12:00                       0 / 0,7                   56,0 / 81,3      8
-   IBM   0DTE  12:30                         0 / 1                   40,0 / 46,6      8
-   IBM   0DTE  13:00                         0 / 0                   33,0 / 76,4      9
-   IBM   0DTE  13:30                         0 / 0                   62,0 / 79,6      6
+   IBM   0DTE  09:30                       1 / 2,5                  61,5 / 103,5      5
+   IBM   0DTE  10:00                         0 / 1                  72,0 / 104,0     10
+   IBM   0DTE  10:30                       0,5 / 1                   41,5 / 58,4      9
+   IBM   0DTE  11:00                         0 / 1                   52,0 / 85,0      9
+   IBM   0DTE  11:30                       0 / 0,2                   37,0 / 76,8     10
+   IBM   0DTE  12:00                       0 / 0,6                   61,0 / 82,4      9
+   IBM   0DTE  12:30                         0 / 1                   43,0 / 90,5      9
+   IBM   0DTE  13:00                         0 / 0                  50,0 / 103,2     11
+   IBM   0DTE  13:30                         0 / 0                   62,0 / 78,4      8
    IBM   0DTE  14:00                         0 / 0                   42,5 / 67,5      6
-   IBM   0DTE  14:30                         0 / 0                  63,0 / 116,5      6
+   IBM   0DTE  14:30                         0 / 0                  52,5 / 103,5      8
+   IBM   0DTE  15:00                             -                             -      1
    IBM 1-7DTE  09:30                       2 / 5,2                  81,0 / 104,6     15
    IBM 1-7DTE  10:00                         2 / 5                   48,0 / 75,2     30
    IBM 1-7DTE  10:30                         2 / 5                   35,0 / 87,0     31
@@ -602,17 +616,18 @@ ticker   venc franja strikes normal (tipico / max) spread$ normal (tipico / max)
    IBM 1-7DTE  14:30                         1 / 4                   30,0 / 59,6     33
    IBM 1-7DTE  15:00                     0,5 / 0,9                   28,5 / 28,9      1
    IBM 1-7DTE  15:30                         1 / 1                   22,0 / 31,6      1
-  COIN   0DTE  09:30                       1 / 3,2                   21,0 / 31,0      4
-  COIN   0DTE  10:00                         0 / 1                   14,0 / 68,0      8
-  COIN   0DTE  10:30                         0 / 0                   15,0 / 34,0      7
-  COIN   0DTE  11:00                         0 / 0                   12,0 / 32,0      8
-  COIN   0DTE  11:30                         0 / 0                   22,0 / 32,0      8
-  COIN   0DTE  12:00                         0 / 0                    9,5 / 15,2      8
-  COIN   0DTE  12:30                         0 / 0                   13,0 / 32,0      8
-  COIN   0DTE  13:00                         0 / 0                   18,5 / 28,5      9
-  COIN   0DTE  13:30                         0 / 0                   10,0 / 10,7      6
+  COIN   0DTE  09:30                       1,5 / 3                   21,5 / 58,5      5
+  COIN   0DTE  10:00                         0 / 1                   21,5 / 70,8     10
+  COIN   0DTE  10:30                         0 / 0                   18,0 / 45,9      9
+  COIN   0DTE  11:00                         0 / 0                   12,5 / 49,1      9
+  COIN   0DTE  11:30                         0 / 0                   22,0 / 35,2     10
+  COIN   0DTE  12:00                         0 / 0                   11,0 / 25,6      9
+  COIN   0DTE  12:30                         0 / 0                   15,0 / 38,0      9
+  COIN   0DTE  13:00                         0 / 0                   18,5 / 28,5     11
+  COIN   0DTE  13:30                         0 / 0                   10,0 / 10,7      8
   COIN   0DTE  14:00                         0 / 0                     9,0 / 9,0      6
-  COIN   0DTE  14:30                         0 / 0                   12,0 / 17,6      6
+  COIN   0DTE  14:30                         0 / 0                   12,0 / 17,6      8
+  COIN   0DTE  15:00                             -                             -      1
   COIN 1-7DTE  09:30                       4 / 7,2                   32,0 / 71,2     15
   COIN 1-7DTE  10:00                         3 / 7                   23,0 / 46,2     30
   COIN 1-7DTE  10:30                         3 / 7                   21,0 / 36,0     31
@@ -626,17 +641,18 @@ ticker   venc franja strikes normal (tipico / max) spread$ normal (tipico / max)
   COIN 1-7DTE  14:30                       2,5 / 6                   14,5 / 31,5     33
   COIN 1-7DTE  15:00                         0 / 0                   18,0 / 20,4      1
   COIN 1-7DTE  15:30                     1,5 / 1,9                   22,0 / 30,0      1
-  BABA   0DTE  09:30                         0 / 0                   27,0 / 40,2      4
-  BABA   0DTE  10:00                         0 / 0                   10,0 / 18,0      8
-  BABA   0DTE  10:30                       0 / 0,4                    8,0 / 13,4      7
-  BABA   0DTE  11:00                         0 / 0                     7,0 / 9,5      8
-  BABA   0DTE  11:30                        0 / 27                   8,0 / 107,0      8
-  BABA   0DTE  12:00                        0 / 27                  12,0 / 107,0      8
-  BABA   0DTE  12:30                        0 / 27                  13,0 / 107,0      8
-  BABA   0DTE  13:00                     13,5 / 27                  59,5 / 107,0      9
-  BABA   0DTE  13:30                        0 / 27                  10,5 / 107,0      6
+  BABA   0DTE  09:30                         0 / 0                   21,5 / 38,5      5
+  BABA   0DTE  10:00                         0 / 0                    9,5 / 17,5     10
+  BABA   0DTE  10:30                       0 / 0,4                    8,0 / 13,4      9
+  BABA   0DTE  11:00                         0 / 0                    7,0 / 12,4      9
+  BABA   0DTE  11:30                        0 / 27                   7,0 / 107,0     10
+  BABA   0DTE  12:00                        0 / 27                  12,0 / 107,0      9
+  BABA   0DTE  12:30                        0 / 27                  13,0 / 107,0      9
+  BABA   0DTE  13:00                     13,5 / 27                  59,5 / 107,0     11
+  BABA   0DTE  13:30                        0 / 27                  10,0 / 107,0      8
   BABA   0DTE  14:00                        0 / 27                  13,5 / 107,0      6
-  BABA   0DTE  14:30                        0 / 27                  17,5 / 107,0      6
+  BABA   0DTE  14:30                        0 / 27                  17,5 / 107,0      8
+  BABA   0DTE  15:00                             -                             -      1
   BABA 1-7DTE  09:30                         2 / 4                   15,0 / 27,8     15
   BABA 1-7DTE  10:00                         2 / 3                    9,0 / 17,1     30
   BABA 1-7DTE  10:30                         1 / 3                    7,5 / 16,9     31
@@ -650,17 +666,18 @@ ticker   venc franja strikes normal (tipico / max) spread$ normal (tipico / max)
   BABA 1-7DTE  14:30                         1 / 3                    7,0 / 13,0     33
   BABA 1-7DTE  15:00                         0 / 0                    8,5 / 11,3      1
   BABA 1-7DTE  15:30                     0,5 / 0,9                     4,5 / 6,5      1
-  INTC   0DTE  09:30                         0 / 1                    5,0 / 11,2      4
-  INTC   0DTE  10:00                         0 / 1                     3,0 / 5,0      8
-  INTC   0DTE  10:30                         0 / 0                     4,0 / 5,3      7
-  INTC   0DTE  11:00                         0 / 0                     3,0 / 6,0      8
-  INTC   0DTE  11:30                         0 / 0                     3,0 / 6,9      8
-  INTC   0DTE  12:00                         0 / 0                     3,0 / 5,4      8
-  INTC   0DTE  12:30                         0 / 0                     2,0 / 6,6      8
-  INTC   0DTE  13:00                         0 / 0                     3,5 / 4,3      9
-  INTC   0DTE  13:30                         0 / 0                     3,5 / 4,7      6
+  INTC   0DTE  09:30                         0 / 1                    5,0 / 10,9      5
+  INTC   0DTE  10:00                       0 / 0,7                     2,0 / 5,0     10
+  INTC   0DTE  10:30                         0 / 0                     3,5 / 4,9      9
+  INTC   0DTE  11:00                         0 / 0                     3,0 / 5,8      9
+  INTC   0DTE  11:30                         0 / 0                     3,0 / 9,0     10
+  INTC   0DTE  12:00                         0 / 0                     3,0 / 5,2      9
+  INTC   0DTE  12:30                         0 / 0                     2,0 / 6,2      9
+  INTC   0DTE  13:00                         0 / 0                     3,0 / 4,2     11
+  INTC   0DTE  13:30                         0 / 0                     3,0 / 4,6      8
   INTC   0DTE  14:00                         0 / 0                     4,0 / 5,0      6
-  INTC   0DTE  14:30                         0 / 0                     4,0 / 4,0      6
+  INTC   0DTE  14:30                         0 / 0                     4,0 / 4,0      8
+  INTC   0DTE  15:00                         0 / 0                     2,0 / 2,0      1
   INTC 1-7DTE  09:30                         2 / 5                     5,0 / 7,4     15
   INTC 1-7DTE  10:00                         2 / 5                     3,5 / 6,0     30
   INTC 1-7DTE  10:30                       2 / 4,9                     3,0 / 5,0     31
@@ -674,17 +691,18 @@ ticker   venc franja strikes normal (tipico / max) spread$ normal (tipico / max)
   INTC 1-7DTE  14:30                         2 / 4                     2,0 / 4,0     33
   INTC 1-7DTE  15:00                     0,5 / 0,9                     1,5 / 1,9      1
   INTC 1-7DTE  15:30                         1 / 1                     1,0 / 1,0      1
-  QCOM   0DTE  09:30                       1 / 1,4                   32,0 / 88,6      4
-  QCOM   0DTE  10:00                         0 / 1                   23,0 / 63,2      8
-  QCOM   0DTE  10:30                         0 / 1                   25,0 / 59,6      7
-  QCOM   0DTE  11:00                         0 / 1                   27,0 / 73,2      8
-  QCOM   0DTE  11:30                         0 / 1                   26,0 / 51,0      8
-  QCOM   0DTE  12:00                         0 / 1                   22,5 / 41,0      8
-  QCOM   0DTE  12:30                         0 / 1                   25,0 / 38,0      8
-  QCOM   0DTE  13:00                         0 / 0                   21,0 / 68,0      9
-  QCOM   0DTE  13:30                         0 / 0                   18,0 / 38,0      6
+  QCOM   0DTE  09:30                     0,5 / 1,3                   30,0 / 87,2      5
+  QCOM   0DTE  10:00                         0 / 1                   38,0 / 70,4     10
+  QCOM   0DTE  10:30                         0 / 1                   25,0 / 63,5      9
+  QCOM   0DTE  11:00                         0 / 1                   30,0 / 69,4      9
+  QCOM   0DTE  11:30                         0 / 1                   25,5 / 50,7     10
+  QCOM   0DTE  12:00                         0 / 1                   25,0 / 68,0      9
+  QCOM   0DTE  12:30                       0 / 0,8                   25,0 / 36,8      9
+  QCOM   0DTE  13:00                         0 / 0                   27,0 / 68,0     11
+  QCOM   0DTE  13:30                         0 / 0                   19,0 / 50,0      8
   QCOM   0DTE  14:00                         0 / 0                   21,0 / 35,0      6
-  QCOM   0DTE  14:30                         0 / 0                   27,5 / 40,9      6
+  QCOM   0DTE  14:30                         0 / 0                   34,0 / 50,0      8
+  QCOM   0DTE  15:00                         0 / 0                   79,0 / 79,0      1
   QCOM 1-7DTE  09:30                       2 / 5,1                   39,5 / 95,4     15
   QCOM 1-7DTE  10:00                         2 / 5                   30,5 / 59,1     30
   QCOM 1-7DTE  10:30                         2 / 5                   22,0 / 47,8     31
